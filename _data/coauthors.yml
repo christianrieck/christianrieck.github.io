@@ -124,6 +124,10 @@
   - firstname: ["Arne"]
     url: https://www.ibr.cs.tu-bs.de/users/aschmidt/
 
+"schneider":
+  - firstname: ["Samuel"]
+    url: https://i11www.iti.kit.edu/members/samuel_schneider/index
+
 "stock":
   - firstname: ["Frederick"]
     url: https://fred-stock.github.io/
