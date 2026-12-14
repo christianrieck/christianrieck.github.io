@@ -15,6 +15,7 @@ This site is very much in progress...
 * [Workshop on Combinatorics, Algorithms, and Geometry](https://tmuetze.de/workshop26.html)
 
 ### Program committee
+* [Symposium on Graph Drawing and Network Visualization (GD 2027)](https://graphdrawing.github.io/gd2027/)
 * [Symposium on Computational Geometry (SoCG 2027)](https://cgweek27.computational-geometry.org/)
 * [European Workshop on Computational Geometry (EuroCG 2027) > Co-chair](https://eurocg2027.on.liu.se/)
 * [Symposium on Experimental Algorithms (SEA 2026)](https://sea2026.github.io/)
