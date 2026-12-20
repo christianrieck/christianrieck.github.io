@@ -82,8 +82,9 @@
           {% if forloop.first == false -%}
             {%- if forloop.length > 2 %}, {% elsif forloop.length == 2 %}  {% endif %}
           {%- endif %}
-          {%- if forloop.last and author_array_limit == author_array_size %}and {% endif -%}
         {% endif %}
+        <span class="text-nowrap">
+        {%- if forloop.length > 1 and forloop.last and author_array_limit == author_array_size %}and {% endif -%}
         {%- if author_is_self -%}
           <em>
             {{- author.first }}
@@ -100,7 +101,8 @@
             {{ author_last_html -}}
           {% endif %}
         {%- endif -%}
-      {% endfor %}
+        </span>
+      {%- endfor %}
       {%- assign more_authors = author_array_size | minus: author_array_limit -%}
 
       {%- assign more_authors_hide = more_authors | append: ' more author' -%}
