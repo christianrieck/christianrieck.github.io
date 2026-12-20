@@ -62,10 +62,6 @@
           }
         }
 
-        .award {
-          color: var(--global-theme-color) !important;
-          border: 1px solid var(--global-theme-color);
-        }
       }
 
       .title {
@@ -98,7 +94,13 @@
           }
         }
       }
-
+      
+      .publication-highlight {
+        font-weight: 500;
+        color: var(--global-highlight-color);
+        margin-top: 0.15rem;
+      }
+      
       .links {
         a.btn {
           color: var(--global-text-color);
@@ -116,9 +118,6 @@
         }
         a.identifier.btn {
           text-transform: none;
-        }
-        a.award.btn {
-          border-color: var(--global-highlight-color);
         }
       }
 
@@ -176,12 +175,6 @@
       div.abstract.hidden.open {
         border-color: var(--global-text-color);
       }
-    }
-    div.award.hidden {
-      border: dashed 1px var(--global-bg-color);
-    }
-    div.award.hidden.open {
-      border-color: var(--global-highlight-color);
     }
   }
 }
