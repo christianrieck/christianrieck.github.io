@@ -218,7 +218,12 @@
         <a href="{{ entry.url }}" class="btn btn-sm z-depth-0" role="button">URL</a>
       {% endif %}
       {% if entry.arxiv %}
-        <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
+        <a href="https://arxiv.org/abs/{{ entry.arxiv }}"
+          class="btn btn-sm z-depth-0"
+          aria-label="arXiv {{ entry.arxiv }}">
+          <i class="ai ai-arxiv ai-lg mr-1" aria-hidden="true"></i>
+          {{ entry.arxiv }}
+        </a>
       {% endif %}
       {% if entry.hal %}
         <a href="https://hal.science/{{ entry.hal }}" class="btn btn-sm z-depth-0" role="button">HAL</a>
