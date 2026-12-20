@@ -28,7 +28,7 @@ layout: default
           {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
       30vw, 95vw"{% endcapture %}
           {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt="Christian Rieck"
             cache_bust=true
           %}
         {% endif %}
@@ -38,7 +38,29 @@ layout: default
         <!-- Social -->
         {% if page.social %}
           <div class="social">
-            <div class="contact-icons">{% social_links %}</div>
+            <div class="contact-icons">
+              {% assign socials = site.data.socials %}
+
+              <a href="{{ socials.dblp_url }}"
+                title="DBLP" aria-label="DBLP">
+                <i class="ai ai-dblp" aria-hidden="true"></i>
+              </a>
+
+              <a href="https://scholar.google.com/citations?user={{ socials.scholar_userid }}"
+                title="Google Scholar" aria-label="Google Scholar">
+                <i class="ai ai-google-scholar" aria-hidden="true"></i>
+              </a>
+
+              <a href="https://orcid.org/{{ socials.orcid_id }}"
+                title="ORCID" aria-label="ORCID">
+                <i class="ai ai-orcid" aria-hidden="true"></i>
+              </a>
+
+              <a href="https://arxiv.org/a/{{ socials.arxiv_id }}.html"
+                title="arXiv" aria-label="arXiv">
+                <i class="ai ai-arxiv" aria-hidden="true"></i>
+              </a>
+            </div>
             <div class="contact-note">{{ site.contact_note }}</div>
           </div>
         {% endif %}

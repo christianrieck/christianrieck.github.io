@@ -7,10 +7,9 @@ nav: true
 nav_order: 2
 ---
 
-I try to keep the list below up to date. 
 For additional references and lists, you may check [DBLP](https://dblp.uni-trier.de/pid/206/6818.html), [Google Scholar](https://scholar.google.de/citations?user=Mz7GqoIAAAAJ), and [ORCID](https://orcid.org/0000-0003-0846-5163). 
-Publications are listed in reversed chronological order. 
-For most papers, the authors are listed alphabetically due to the Hardy-Littlewood rules. 
+Publications are listed in reverse chronological order. 
+For most papers, authors are listed alphabetically, following the conventions of mathematics and theoretical computer science.
 
 <div class="publications">
 
@@ -35,18 +34,17 @@ Sofia Brenner,
 Anna Brötzner, 
 Jean Cardinal, 
 Johannes Carmesin, 
-Kenneth Cheung, 
+Kenneth C. Cheung, 
 Joseph Dorfer, 
 Sándor P. Fekete, 
 Omrit Filtser, 
 Jonas Friemel, 
 Javier Garcia, 
-Neil Gershenfeld, 
+Neil A. Gershenfeld, 
 Petr Gregor, 
 Joachim Gudmundsson, 
 Benedikt Hahn, 
-Paula Herber, 
-Hung Hoang, 
+Hung P. Hoang, 
 Sven von Höveling, 
 Li Huang, 
 Zijin Huang, 
@@ -87,4 +85,4 @@ Birgit Vogtenhuber,
 Tobias Wallner, 
 Sampson Wong, 
 Michael Yannuzzi, 
-James Zuber.
+James R. Zuber.
