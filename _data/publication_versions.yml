@@ -1,0 +1,34 @@
+# Use the exact BibTeX keys from _bibliography/papers.bib.
+# Each pair generates both links. Ordered by journal year, newest first.
+
+# Disproving two conjectures on the Hamiltonicity of Venn diagrams
+- conference: "disproving-venn"
+  journal: "disproving-venn-jocg"
+
+# Coordinated motion planning: Multi-agent path finding in a densely packed, bounded domain
+- conference: "DBLP:conf/isaac/FeketeK0NRS24"
+  journal: "DBLP:journals/aamas/FeketeK0NRS26"
+
+# Guarding polyominoes under k-hop visibility
+- conference: "DBLP:conf/latin/FiltserKNRS24"
+  journal: "DBLP:journals/algorithmica/FiltserKNRS25"
+
+# Efficiently reconfiguring a connected swarm of labeled robots
+- conference: "DBLP:conf/isaac/FeketeKRS022"
+  journal: "DBLP:journals/aamas/FeketeKRSS24"
+
+# The dispersive art gallery problem
+- conference: "DBLP:conf/isaac/RieckS22"
+  journal: "DBLP:journals/comgeo/RieckS24"
+
+# Connected coordinated motion planning with bounded stretch
+- conference: "DBLP:conf/isaac/FeketeKKRS21"
+  journal: "DBLP:journals/aamas/FeketeKKRS23"
+
+# Particle-based assembly using precise global control
+- conference: "DBLP:conf/wads/KellerRSS21"
+  journal: "DBLP:journals/algorithmica/KellerRSS22"
+
+# Tilt assembly: Algorithms for micro-factories that build objects with uniform external forces
+- conference: "DBLP:conf/isaac/BeckerFKKRSS17"
+  journal: "DBLP:journals/algorithmica/BeckerFKKRSS20"

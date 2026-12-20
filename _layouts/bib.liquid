@@ -298,6 +298,15 @@
       {% if entry.website %}
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
+      {% for version in site.data.version_links[entry.key] %}
+        <a href="{{ '/publications/' | relative_url }}#{{ version.key | escape }}"
+           class="btn btn-sm z-depth-0 identifier"
+           title="{{ version.kind }} version"
+           aria-label="{{ version.kind }} version at {{ version.label | escape }}">
+          <i class="fa-solid fa-arrow-right-arrow-left mr-1" aria-hidden="true"></i>
+          {{ version.label | escape }}
+        </a>
+      {% endfor %}
       {% if entry.award or entry.invitation %}
         <div class="publication-highlights">
           {% if entry.award %}
