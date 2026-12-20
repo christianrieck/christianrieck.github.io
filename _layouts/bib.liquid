@@ -48,7 +48,12 @@
   <!-- Entry bib key -->
 <div id="{{ entry.key }}" class="col-sm">
     <!-- Title -->
-    <div class="title">{{ entry.title }}</div>
+    <div class="title">
+      <a href="{{ '/publications/' | relative_url }}#{{ entry.key }}"
+        title="Permanent link to this publication">
+        {{ entry.title }}
+      </a>
+    </div>
     <!-- Author -->
     <div class="author">
       {% assign author_array_size = entry.author_array | size %}
@@ -83,7 +88,7 @@
             {%- if forloop.length > 2 %}, {% elsif forloop.length == 2 %}  {% endif %}
           {%- endif %}
         {% endif %}
-        <span class="text-nowrap">
+        <span class="author-name">
         {%- if forloop.length > 1 and forloop.last and author_array_limit == author_array_size %}and {% endif -%}
         {%- if author_is_self -%}
           <em>
