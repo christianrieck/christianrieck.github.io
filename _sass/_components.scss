@@ -178,12 +178,25 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+// News
+
+.news {
+  .table th[scope="row"] {
+    padding-left: 0;
+  }
+}
+
 // Social (bottom)
 
 .social {
   text-align: center;
 
   .contact-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
     font-size: 2.3rem;
 
     a {
