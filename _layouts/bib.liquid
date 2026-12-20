@@ -159,7 +159,7 @@
       {% capture entrytype %}In {{ entry.booktitle }}{% endcapture %}
     {% elsif thesis contains entry.type %}
       {% capture entrytype %}{{ entry.school }}{% endcapture %}
-    {% endif %}
+    {% else %}
       {% capture entrytype %}{% endcapture %}
     {% endif %}
     {% assign entrypages = '' %}
