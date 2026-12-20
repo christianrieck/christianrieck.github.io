@@ -10,6 +10,37 @@ $(document).ready(function () {
   });
   $("a").removeClass("waves-effect waves-light");
 
+  // Publication abstracts and permalinks
+  function showAbstract(paper) {
+    document.querySelectorAll(".paper-abstract").forEach((abstract) => {
+      abstract.hidden = !paper?.contains(abstract);
+
+      const title = abstract.closest(".col-sm").querySelector(".title a");
+      title.setAttribute("aria-expanded", String(!abstract.hidden));
+    });
+  }
+
+  function openLinkedAbstract() {
+    const paper = document.querySelector("ol.bibliography .col-sm:target");
+    showAbstract(paper);
+  }
+
+  openLinkedAbstract();
+  window.addEventListener("hashchange", openLinkedAbstract);
+
+  $(".publications .title a").on("click", function (event) {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (this.href !== window.location.href) return;
+
+    const paper = this.closest(".col-sm");
+    const abstract = paper.querySelector(".paper-abstract");
+
+    if (abstract) {
+      event.preventDefault();
+      showAbstract(abstract.hidden ? paper : null);
+    }
+  });
+
   // bootstrap-toc
   if ($("#toc-sidebar").length) {
     // remove related publications years from the TOC

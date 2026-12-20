@@ -207,9 +207,6 @@
     </div>
     <!-- Links/Buttons -->
     <div class="links">
-      {% if entry.abstract %}
-        <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
-      {% endif %}
       {% if entry.doi %}
         <a href="https://doi.org/{{ entry.doi }}"
           class="btn btn-sm z-depth-0 identifier"
@@ -412,9 +409,8 @@
     {% endif %}
 
     {% if entry.abstract %}
-      <!-- Hidden abstract block -->
-      <div class="abstract hidden">
-        <p>{{ entry.abstract }}</p>
+      <div class="paper-abstract" hidden>
+        {{ entry.abstract | markdownify }}
       </div>
     {% endif %}
 

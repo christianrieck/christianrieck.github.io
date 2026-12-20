@@ -182,6 +182,18 @@
         }
       }
 
+      .paper-abstract {
+        margin-top: 0.75rem;
+        font-size: 0.9rem;
+        line-height: 1.5;
+        text-align: justify;
+        color: var(--global-text-color);
+
+        p:last-child {
+          margin-bottom: 0;
+        }
+      }
+
       .hidden {
         font-size: 0.875rem;
         max-height: 0px;
