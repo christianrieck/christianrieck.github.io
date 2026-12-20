@@ -114,6 +114,9 @@
             border-color: var(--global-theme-color);
           }
         }
+        a.identifier.btn {
+          text-transform: none;
+        }
         a.award.btn {
           border-color: var(--global-highlight-color);
         }

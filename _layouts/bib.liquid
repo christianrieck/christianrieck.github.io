@@ -212,10 +212,21 @@
         <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
       {% endif %}
       {% if entry.doi %}
-        <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0" role="button">DOI</a>
+        <a href="https://doi.org/{{ entry.doi }}"
+          class="btn btn-sm z-depth-0 identifier"
+          title="DOI: {{ entry.doi }}">
+          <i class="ai ai-doi ai-lg mr-1" aria-hidden="true"></i>
+          {{ entry.shortvenue | default: 'DOI' }}
+        </a>
       {% endif %}
       {% if entry.url %}
-        <a href="{{ entry.url }}" class="btn btn-sm z-depth-0" role="button">URL</a>
+        <a href="{{ entry.url }}"
+          class="btn btn-sm z-depth-0 identifier"
+          title="{{ entry.url }}">
+          <i class="fa-solid fa-arrow-up-right-from-square mr-1"
+            aria-hidden="true"></i>
+          {{ entry.shortvenue | default: 'URL' }}
+        </a>
       {% endif %}
       {% if entry.arxiv %}
         <a href="https://arxiv.org/abs/{{ entry.arxiv }}"
