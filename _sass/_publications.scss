@@ -95,13 +95,27 @@
         }
       }
       
-      .publication-highlight {
-        font-weight: 500;
-        color: var(--global-highlight-color);
-        margin-top: 0.15rem;
-      }
-      
       .links {
+          display: flex;
+          align-items: center;
+          flex-wrap: wrap;
+          column-gap: 0.25rem;
+
+        .publication-highlights {
+          display: flex;
+          align-items: center;
+          flex-wrap: wrap;
+          justify-content: flex-end;
+          margin-left: auto;
+          gap: 1rem;
+          font-size: 0.64rem;
+          font-weight: 400;
+          color: var(--global-text-color);
+
+          i {
+            font-size: 1.25em;
+          }
+        }
         a.btn {
           color: var(--global-text-color);
           border: 1px solid var(--global-text-color);

@@ -200,19 +200,6 @@
     <div class="periodical">
       {{ entry.note | strip }}
     </div>
-    {% if entry.award %}
-      <div class="publication-highlight">
-        <i class="fa-solid fa-trophy fa-fw mr-1" aria-hidden="true"></i>
-        {{ entry.award }}
-      </div>
-    {% endif %}
-
-    {% if entry.invitation %}
-      <div class="publication-highlight">
-        <i class="fa-solid fa-envelope fa-fw mr-1" aria-hidden="true"></i>
-        {{ entry.invitation }}
-      </div>
-    {% endif %}
     <!-- Links/Buttons -->
     <div class="links">
       {% if entry.abstract %}
@@ -297,6 +284,23 @@
       {% endif %}
       {% if entry.website %}
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
+      {% endif %}
+      {% if entry.award or entry.invitation %}
+        <div class="publication-highlights">
+          {% if entry.award %}
+            <span>
+              <i class="fa-solid fa-trophy fa-fw mr-1" aria-hidden="true"></i>
+              {{ entry.award }}
+            </span>
+          {% endif %}
+
+          {% if entry.invitation %}
+            <span>
+              <i class="fa-solid fa-envelope fa-fw mr-1" aria-hidden="true"></i>
+              {{ entry.invitation }}
+            </span>
+          {% endif %}
+        </div>
       {% endif %}
     </div>
     {% if site.enable_publication_badges %}
