@@ -30,7 +30,7 @@ $(document).ready(function () {
 
   $(".publications .title a").on("click", function (event) {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    if (this.href !== window.location.href) return;
+    if (this.pathname === window.location.pathname && this.hash !== window.location.hash) return;
 
     const paper = this.closest(".col-sm");
     const abstract = paper.querySelector(".paper-abstract");
