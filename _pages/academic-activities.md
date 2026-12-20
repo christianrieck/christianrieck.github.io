@@ -9,7 +9,7 @@ nav_order: 3
 This site is very much in progress...
 
 ### Recent workshops and seminars
-* [6th Rhein-Ruhr Computational Geometry Workshop](https://ae.cs.tu-dortmund.de/events/rhein-ruhr-ws/)
+* [5th Rhein-Ruhr Computational Geometry Workshop](https://ae.cs.tu-dortmund.de/events/rhein-ruhr-ws/)
 * [Order & Geometry 2026](https://sites.google.com/view/ordergeometry2026/)
 * [European Research Week on Geometric Graphs 2026](https://ggweek2026.science.uu.nl/)
 * [Workshop on Combinatorics, Algorithms, and Geometry](https://tmuetze.de/workshop26.html)
@@ -24,4 +24,4 @@ This site is very much in progress...
 ### Organizing committees
 * [European Workshop on Computational Geometry (EuroCG 2027)](https://eurocg2027.on.liu.se/)
 * [Dagstuhl seminar 'Discrete Reconfiguration of Geometric Graphs, Drawings, and Arrangements'](https://www.dagstuhl.de/27102)
-* [Workshop on 'Combinatorics, Algorithms, and Geometry'](http://tmuetze.de/workshop26.html)
+* [Workshop on 'Combinatorics, Algorithms, and Geometry'](https://tmuetze.de/workshop26.html)

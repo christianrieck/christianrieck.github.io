@@ -19,8 +19,8 @@ For most papers, authors are listed alphabetically, following the conventions of
 
 ### Coauthors
 
-In my opinion, collaboration is crucial and an important aspect to achieve long-term success. 
-I already had the pleasure of working with the following international scientists, in alphabetical order of their last name:
+One of the things I enjoy most about research is collaborating with others. 
+So far, I have had the pleasure of working with the following people, listed alphabetically by their last name.
 
 Amira Abdel-Rahman, 
 Oswin Aichholzer, 
@@ -73,6 +73,7 @@ Benoît Piranda,
 Valentin Polishchuk, 
 Jan-Marc Reinhardt, 
 Morteza Saghafian, 
+Soham Samanta, 
 Christian Scheffer, 
 Arne Schmidt, 
 Christiane Schmidt, 

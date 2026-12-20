@@ -8,7 +8,6 @@ module PublicationVersions
   def self.link_to(paper, kind)
     venue = paper[:shortvenue].to_s.strip
     venue = "#{kind} version" if venue.empty?
-    label = [venue, paper[:year].to_s.strip].reject(&:empty?).join(" ")
     { "key" => paper.key, "label" => venue, "kind" => kind }
   end
 
