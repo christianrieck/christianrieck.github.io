@@ -9,7 +9,7 @@ module PublicationVersions
     venue = paper[:shortvenue].to_s.strip
     venue = "#{kind} version" if venue.empty?
     label = [venue, paper[:year].to_s.strip].reject(&:empty?).join(" ")
-    { "key" => paper.key, "label" => label, "kind" => kind }
+    { "key" => paper.key, "label" => venue, "kind" => kind }
   end
 
   def self.problem(conference, journal)
