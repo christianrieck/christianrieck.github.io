@@ -34,12 +34,22 @@
 - date: "2027"
   type: pc
   committees:
-    - label: GD 2027
+    - label: GD
       title: Graph Drawing and Network Visualization
       url: https://graphdrawing.github.io/gd2027/
-    - label: SoCG 2027
+    - label: SoCG
       title: Symposium on Computational Geometry
       url: https://cgweek27.computational-geometry.org/
+
+- date: "2027"
+  type: review
+  venues:
+    - label: SoCG
+      title: Symposium on Computational Geometry
+    - label: SOSA
+      title: Symposium on Simplicity in Algorithms
+    - label: SODA
+      title: Symposium on Discrete Algorithms
 
 - date: "2026-09-22"
   end_date: "2026-09-25"
@@ -60,7 +70,7 @@
   type: workshop
   title: European Research Week on Geometric Graphs (GGWeek)
   url: https://ggweek2026.science.uu.nl/
-  location: Near Oss, the Netherlands
+  location: Kasteel van Oijen, Netherlands
 
 - date: "2026-03-26"
   type: talk
@@ -102,8 +112,23 @@
 - date: "2026"
   type: pc
   committees:
-    - label: Symposium on Experimental Algorithms (SEA)
+    - label: SEA
+      title: Symposium on Experimental Algorithms
       url: https://sea2026.github.io/
+
+- date: "2026"
+  type: review
+  venues:
+    - label: SoCG
+      title: Symposium on Computational Geometry
+    - label: LATIN
+      title: Latin American Theoretical Informatics Symposium
+    - label: SWAT
+      title: Scandinavian Symposium on Algorithm Theory
+    - label: WALCOM
+      title: International Conference and Workshops on Algorithms and Computation
+    - label: CCCG
+      title: Canadian Conference on Computational Geometry
 
 - date: "2025-11-15"
   type: talk
