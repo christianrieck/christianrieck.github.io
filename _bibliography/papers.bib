@@ -100,7 +100,11 @@
   pages        = {26:1--26:18},
   arxiv        = {2603.08537},
   doi          = {10.4230/LIPIcs.ESA.2026.26},
-  selected     = {true}
+  selected     = {true},
+  abstract     = {In the classic sliding cube model for programmable matter in three dimensions, the task is to find a reconfiguration sequence between two connected configurations of n indistinguishable unit cube modules by sliding modules along their neighbors' faces. 
+    Depending on the objective, this sequence should minimize either the total energy expended (the number of moves) or the total elapsed time (the makespan). 
+    We give a number of results for the three-dimensional setting, including (i) the first algorithm that achieves worst-case optimal makespan under parallel motion in three dimensions, (ii) a proof of log-APX-hardness to decide either the optimal makespan or the optimal number of moves, which is the strongest known inapproximability bound in any related model, and (iii) a proof of NP-hardness to decide the optimal makespan under parallel motion, even if the two configurations differ only by one module and the optimal makespan is at most two. 
+    Our results strengthen the inapproximability claim from [Hugo A. Akitaya et al., 2022] and answer a question of [Akitaya et al., 2025] in the negative.}
 }
 
 @inproceedings{parking-conjecture,
@@ -214,21 +218,30 @@
 }
 
 @inproceedings{doi:10.1137/1.9781611978971.222,
-abbr           = {Conference},
-shortvenue     = {SODA},
-author         = {Nastaran Behrooznia and 
-                  Sofia Brenner and 
-                  Arturo Merino and 
-                  Torsten Mütze and 
-                  Christian Rieck and 
-                  Francesco Verciani},
-title          = {Listing faces of polytopes},
-booktitle      = {ACM-SIAM Symposium on Discrete Algorithms (SODA)},
-pages          = {6212--6222},
-year           = {2026},
-doi            = {10.1137/1.9781611978971.222},
-arxiv          = {2412.02584},
-selected       = {true}
+  abbr           = {Conference},
+  shortvenue     = {SODA},
+  author         = {Nastaran Behrooznia and 
+                    Sofia Brenner and 
+                    Arturo Merino and 
+                    Torsten Mütze and 
+                    Christian Rieck and 
+                    Francesco Verciani},
+  title          = {Listing faces of polytopes},
+  booktitle      = {ACM-SIAM Symposium on Discrete Algorithms (SODA)},
+  pages          = {6212--6222},
+  year           = {2026},
+  doi            = {10.1137/1.9781611978971.222},
+  arxiv          = {2412.02584},
+  selected       = {true},
+  abstract       = {This paper investigates the problem of listing faces of combinatorial polytopes, such as hypercubes, permutahedra, associahedra, and their generalizations, namely graph associahedra and quotientopes.
+    Firstly, we consider the face lattice, which is the inclusion order of all faces of a polytope, and we seek a Hamiltonian cycle in its cover graph, i.e., for any two consecutive faces, one must be a subface of the other, and their dimensions differ by 1. 
+    We construct such Hamiltonian cycles for hypercubes, permutahedra, B-permutahedra, associahedra, cyclic polytopes, 3-dimensional polytopes, graph associahedra of chordal graphs, and quotientopes.
+    Secondly, we consider facet-Hamiltonian cycles, which are cycles on the skeleton of a polytope that enter and leave every facet exactly once. 
+    This notion was recently introduced by Akitaya, Cardinal, Felsner, Kleist, and Lauff (SODA 2025), where the authors conjectured that B-permutahedra admit a facet-Hamiltonian cycle for all dimensions. 
+    We construct such facet-Hamiltonian cycles in this paper, thus establishing their conjecture as a theorem. 
+    A key tool we use are so-called rhombic strips, which are certain planar spanning subgraphs of the cover graph of the face lattice. 
+    Specifically, we construct a rhombic strip in the face lattice of the hypercube of any dimension, and characterize the existence of rhombic strips in the face lattice of 3-dimensional polytopes.
+    Our constructions yield time- and space-efficient algorithms for computing the aforementioned cycles and thus for listing the corresponding combinatorial objects, including ordered set partitions and dissections of a convex polygon.}
 }
 
 @inproceedings{eurocg26-005,
@@ -335,7 +348,12 @@ selected       = {true}
 	year         = {2025},
 	doi          = "10.4230/LIPICS.ICALP.2025.74",
 	arxiv        = {2504.16762},
-	selected     = {true}
+	selected     = {true},
+  abstract     = {Tilt models offer intuitive and clean definitions of complex systems in which particles are influenced by global control commands. 
+    Despite a wide range of applications, there has been almost no theoretical investigation into the associated issues of filling and draining geometric environments. 
+    This is partly because a globally controlled system (i.e., passive matter) exhibits highly complex behavior that cannot be locally restricted. 
+    Thus, there is a strong need for theoretical studies that investigate these models both (1) in terms of relative power to each other, and (2) from a complexity theory perspective. 
+    In this work, we provide (1) general tools for comparing and contrasting different models of global control, and (2) both complexity and algorithmic results on filling and draining.}
 }
 
 @inproceedings{DBLP:conf/case/GarciaFKYKRSSKBFB25,
@@ -524,7 +542,21 @@ selected       = {true}
   year         = {2024},
   doi          = {10.1016/J.COMGEO.2023.102054},
   selected     = {true},
-  invitation   = {special issue}
+  invitation   = {special issue},
+  abstract     = {We introduce a new variant of the art gallery problem that comes from safety issues. 
+    In this variant we are not interested in guard sets of smallest cardinality, but in guard sets with largest possible distances between these guards. 
+    To the best of our knowledge, this variant has not been considered before. 
+    We call it the Dispersive Art Gallery Problem. 
+    In particular, in the dispersive art gallery problem we are given a polygon P and a real number ℓ, and want to decide whether P has a guard set such that every pair of guards in this set is at least a distance of ℓ apart.
+    In this paper, we study the vertex guard variant of this problem for the class of polyominoes. 
+    We consider rectangular visibility and distances as geodesics in the L1-metric. 
+    Our results are as follows. 
+    We give a (simple) thin polyomino such that every guard set has minimum pairwise distances of at most 3. 
+    On the positive side, we describe an algorithm that computes guard sets for simple polyominoes that match this upper bound, i.e., the algorithm constructs worst-case optimal solutions. 
+    We also study the computational complexity of computing guard sets that maximize the smallest distance between all pairs of guards within the guard sets. 
+    We prove that deciding whether there exists a guard set realizing a minimum pairwise distance for all pairs of guards of at least 5 in a given polyomino is NP-complete.
+    We also present an optimal dynamic programming approach that computes a guard set that maximizes the minimum pairwise distance between guards in tree-shaped polyominoes, i.e., computes optimal solutions. 
+    Because the shapes constructed in the NP-hardness reduction are thin as well (but have holes), this result completes the case for thin polyominoes.}
 }
 
 @inproceedings{DBLP:conf/cccg/FeketeMRSS24,
