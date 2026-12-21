@@ -13,11 +13,7 @@
   title: European Workshop on Computational Geometry (EuroCG)
   role: Program committee co-chair and organizing committee member
   location: Norrköping, Sweden
-  links:
-    - label: EuroCG
-      url: https://eurocg2027.on.liu.se/
-    - label: Committees
-      url: https://eurocg2027.on.liu.se/committees/
+  url: https://eurocg2027.on.liu.se/
 
 - date: "2027-03-07"
   end_date: "2027-03-12"
@@ -26,9 +22,7 @@
   title: Discrete Reconfiguration of Geometric Graphs, Drawings, and Arrangements
   role: Co-organized with Therese Biedl, Eva Rotenberg, and Birgit Vogtenhuber
   location: Schloss Dagstuhl, Germany
-  links:
-    - label: Dagstuhl Seminar 27102
-      url: https://www.dagstuhl.de/27102
+  url: https://www.dagstuhl.de/27102
 
 # A compact row for committee memberships without a separate talk or other role.
 - date: "2027"
