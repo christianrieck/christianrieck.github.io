@@ -1,0 +1,120 @@
+# One entry per activity. The layout sorts by date and creates the year headings.
+# Quote dates as "YYYY-MM-DD" or "YYYY" for a role without a specific date.
+# type selects the main filter and badge: talk, organizer, pc, workshop.
+# also adds filters without duplicating an event. badge overrides the visible label.
+# For talks, abstract, paper (BibTeX key), slides, video and program are optional.
+# Use a full URL or a site path such as /assets/pdf/talk.pdf for slides.
+
+- date: "2027-04-07"
+  end_date: "2027-04-09"
+  type: organizer
+  also: [pc, workshop]
+  badge: Co-chair
+  title: European Workshop on Computational Geometry (EuroCG)
+  role: Program committee co-chair and organizing committee member
+  location: Norrköping, Sweden
+  links:
+    - label: EuroCG
+      url: https://eurocg2027.on.liu.se/
+    - label: Committees
+      url: https://eurocg2027.on.liu.se/committees/
+
+- date: "2027-03-07"
+  end_date: "2027-03-12"
+  type: organizer
+  also: [workshop]
+  title: Discrete Reconfiguration of Geometric Graphs, Drawings, and Arrangements
+  role: Co-organized with Therese Biedl, Eva Rotenberg, and Birgit Vogtenhuber
+  location: Schloss Dagstuhl, Germany
+  links:
+    - label: Dagstuhl Seminar 27102
+      url: https://www.dagstuhl.de/27102
+
+# A compact row for committee memberships without a separate talk or other role.
+- date: "2027"
+  type: pc
+  committees:
+    - label: GD 2027
+      title: Graph Drawing and Network Visualization
+      url: https://graphdrawing.github.io/gd2027/
+    - label: SoCG 2027
+      title: Symposium on Computational Geometry
+      url: https://cgweek27.computational-geometry.org/
+
+- date: "2026-09-22"
+  end_date: "2026-09-25"
+  type: workshop
+  title: 5th Rhein-Ruhr Computational Geometry Workshop
+  url: https://ae.cs.tu-dortmund.de/events/rhein-ruhr-ws/
+  location: TU Dortmund, Germany
+
+- date: "2026-09-13"
+  end_date: "2026-09-18"
+  type: workshop
+  title: Order & Geometry
+  url: https://sites.google.com/view/ordergeometry2026/
+  location: Schloss Trebnitz, Germany
+
+- date: "2026-09-07"
+  end_date: "2026-09-11"
+  type: workshop
+  title: European Research Week on Geometric Graphs (GGWeek)
+  url: https://ggweek2026.science.uu.nl/
+  location: Near Oss, the Netherlands
+
+- date: "2026-03-26"
+  type: talk
+  also: [pc, workshop]
+  title: Disproving two conjectures on the Hamiltonicity of Venn diagrams
+  event: European Workshop on Computational Geometry (EuroCG)
+  location: Hagen, Germany
+  paper: disproving-venn-jocg
+  program: https://eurocg26.fernuni-hagen.de/program-thursday.html
+  extra_role: PC member
+  extra_url: https://eurocg26.fernuni-hagen.de/committees.html
+  abstract: >-
+    Can you always add one more curve to a simple Venn diagram and still have a simple
+    Venn diagram? A way to do this is to find a cycle that visits each region exactly
+    once. We found 72 six-curve diagrams for which no such cycle exists, and constructed
+    counterexamples for every larger number of curves.
+
+- date: "2026-03-02"
+  end_date: "2026-03-06"
+  type: organizer
+  also: [workshop]
+  title: Workshop on Combinatorics, Algorithms, and Geometry
+  url: https://tmuetze.de/workshop26.html
+  role: Organizing committee member
+  location: University of Kassel, Germany
+
+- date: "2026-02-20"
+  type: talk
+  badge: Outreach
+  lang: de
+  title: Route wird berechnet … Wie Algorithmen kürzeste Wege finden
+  event: Tag der Mathematik · Talk for high school students in German
+  location: University of Kassel, Germany
+  program: https://www.uni-kassel.de/fb10/institute/mathematik/studium/tag-der-mathematik/programm-2026.html
+  abstract: >-
+    Warum führt uns das Navi manchmal auf einen Umweg? Wir betrachten eine Straßenkarte
+    als Graphen und untersuchen, wie ein Algorithmus den kürzesten Weg findet,
+    ohne jede mögliche Route auszuprobieren.
+
+- date: "2026"
+  type: pc
+  committees:
+    - label: Symposium on Experimental Algorithms (SEA)
+      url: https://sea2026.github.io/
+
+- date: "2025-11-15"
+  type: talk
+  title: Flipping odd matchings in geometric and combinatorial settings
+  event: Kolloquium über Kombinatorik
+  location: Bielefeld University, Germany
+  program: https://www.kolkom.de/download/program/2025-Bielefeld-program.pdf
+  paper: DBLP:conf/gd/AichholzerBD0PR25
+  abstract: >-
+    Pair up all but one vertex of a graph. In one move, the unpaired vertex takes the
+    place of a paired vertex, freeing that vertex for the next move. When can a sequence
+    of these moves transform one matching into another? We study this question for
+    general graphs and for points in the plane where the matching edges must never cross.

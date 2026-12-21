@@ -1,0 +1,298 @@
+// Keep these rules local to the activities page.
+.academic-activities {
+  --activity-muted: color-mix(in srgb, var(--global-text-color) 70%, var(--global-bg-color));
+
+  [hidden] {
+    display: none !important;
+  }
+
+  .activity-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.85rem;
+    padding-bottom: 0.9rem;
+  }
+
+  .post-title {
+    flex: none;
+    margin: 0;
+    font-size: clamp(1.7rem, 5.5vw - 0.6rem, 2.5rem);
+    letter-spacing: -0.025em;
+  }
+
+  .activity-filters {
+    position: relative;
+    flex: none;
+    font-size: clamp(0.8125rem, 1.65vw, 0.875rem);
+
+    button {
+      background: none;
+      color: var(--activity-muted);
+      border: 0;
+      border-bottom: 2px solid transparent;
+      padding: 0.45rem 0 0.24rem;
+      font: inherit;
+      font-weight: 400;
+      cursor: pointer;
+
+      &:hover,
+      &[aria-pressed="true"] {
+        color: var(--global-theme-color);
+      }
+
+      &[aria-pressed="true"] {
+        border-bottom-color: currentColor;
+      }
+    }
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 3px;
+  }
+
+  #activity-options {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.7rem, 3vw - 0.6rem, 1.05rem);
+    white-space: nowrap;
+  }
+
+  .activity-toggle {
+    display: none;
+  }
+
+  // JavaScript measures the heading and all five filters before switching modes.
+  .activity-heading.has-menu {
+    align-items: center;
+    gap: 0.45rem;
+
+    .activity-filters {
+      font-size: 0.875rem;
+    }
+
+    .activity-toggle {
+      display: flex;
+      align-items: center;
+      gap: 0.5em;
+      min-height: 44px;
+      color: var(--global-theme-color);
+      padding: 0 0.2rem;
+
+      &::after {
+        content: "";
+        width: 0.44em;
+        height: 0.44em;
+        border-right: 1.5px solid;
+        border-bottom: 1.5px solid;
+        transform: translateY(-0.1em) rotate(45deg);
+      }
+
+      &[aria-expanded="true"]::after {
+        transform: translateY(0.12em) rotate(225deg);
+      }
+
+      &[aria-expanded="false"] + #activity-options {
+        display: none;
+      }
+    }
+
+    #activity-options {
+      position: absolute;
+      top: 100%;
+      right: 0;
+      z-index: 5;
+      display: grid;
+      gap: 0;
+      min-width: 13rem;
+      background: var(--global-bg-color);
+      border: 1px solid var(--global-divider-color);
+      border-radius: 5px;
+      box-shadow: 0 5px 16px #0002;
+      padding: 0.3rem;
+
+      button {
+        min-height: 44px;
+        padding: 0.65rem 0.85rem;
+        text-align: left;
+        border: 0;
+
+        &[aria-pressed="true"]::after {
+          content: "✓";
+          float: right;
+          margin-left: 1rem;
+        }
+      }
+    }
+  }
+
+  .activity-year h2 {
+    color: var(--global-text-color-light);
+    border-top: 1px solid var(--global-divider-color);
+    text-align: right;
+    font-size: 2rem;
+    padding-top: 0.78rem;
+    margin: 0 0 1.1rem;
+  }
+
+  .activity-row {
+    display: grid;
+    grid-template-columns: 85px minmax(0, 1fr);
+    gap: 30px;
+    align-items: start;
+    margin-bottom: 1.35rem;
+  }
+
+  .activity-badge {
+    display: block;
+    width: 85px;
+    margin-top: 3px;
+    font-size: 0.76rem;
+    line-height: 1.05;
+    text-align: center;
+    padding: 0.24em 0.2em;
+    border-radius: 4px;
+    font-weight: 700;
+    box-shadow: 0 2px 5px #0002;
+    color: #15110a;
+    background: #d6b162;
+
+    &.activity-talk {
+      background: #b62b5c;
+      color: white;
+    }
+
+    &.activity-workshop {
+      background: #4e5c66;
+      color: white;
+    }
+
+    &.activity-pc {
+      background: #839958;
+      color: #0b1008;
+    }
+  }
+
+  .activity-body {
+    overflow-wrap: anywhere;
+  }
+
+  .activity-title,
+  summary,
+  strong {
+    color: var(--global-text-color);
+    font-weight: 700;
+  }
+
+  .activity-title:hover,
+  summary:hover,
+  summary:focus-visible {
+    color: var(--global-theme-color);
+    text-decoration: underline;
+  }
+
+  summary {
+    cursor: pointer;
+    position: relative;
+    list-style: none;
+    width: fit-content;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: -0.85em;
+      top: 0.45em;
+      border-block: 0.3em solid transparent;
+      border-left: 0.45em solid currentColor;
+      opacity: 0.7;
+    }
+  }
+
+  details[open] summary::before {
+    transform: rotate(90deg);
+  }
+
+  details p {
+    font-size: 0.94rem;
+    line-height: 1.55;
+    max-width: 74ch;
+    margin: 0.52rem 0 0.58rem;
+  }
+
+  .activity-meta,
+  .activity-extra {
+    color: var(--activity-muted);
+  }
+
+  .activity-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-top: 0.4rem;
+
+    > a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      color: var(--global-text-color);
+      border: 1px solid currentColor;
+      border-radius: 2px;
+      font-size: 0.73rem;
+      line-height: 1.4;
+      font-weight: 400;
+      padding: 0.28rem 0.78rem;
+
+      &:hover {
+        color: var(--global-theme-color);
+        text-decoration: none;
+      }
+    }
+  }
+
+  .activity-extra {
+    font-size: 0.8rem;
+    border-left: 1px solid var(--global-divider-color);
+    padding: 0.18rem 0 0.18rem 0.9rem;
+    margin-left: 0.3rem;
+  }
+
+  @media (max-width: 680px) {
+    .post-title {
+      font-size: clamp(1.38rem, 5.75vw, 1.7rem);
+    }
+
+    .activity-heading {
+      padding-bottom: 0.5rem;
+    }
+
+    .activity-year h2 {
+      font-size: 1.55rem;
+      padding-top: 0.55rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .activity-row {
+      display: block;
+      margin-bottom: 1.6rem;
+    }
+
+    .activity-badge {
+      margin-bottom: 0.4rem;
+    }
+
+    summary {
+      margin-left: 0.85em;
+    }
+
+    .activity-extra {
+      padding-left: 0.6rem;
+      margin-left: 0;
+    }
+  }
+}
