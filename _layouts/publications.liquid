@@ -1,0 +1,38 @@
+---
+layout: default
+---
+<link rel="stylesheet" href="{{ '/assets/css/publication-filters.css' | relative_url | bust_file_cache }}">
+
+<div class="post publication-index">
+  <header class="post-header publication-heading">
+    <h1 class="post-title">{{ page.title | escape }}</h1>
+    <div class="publication-filters" hidden>
+      <button type="button" class="publication-toggle" aria-expanded="false" aria-controls="publication-options">Filter</button>
+      <div id="publication-options" role="group" aria-label="Filter publications">
+        <button type="button" data-kind="all" aria-pressed="true">All</button>
+        <button type="button" data-kind="conference" aria-pressed="false">Conferences</button>
+        <button type="button" data-kind="journal" aria-pressed="false">Journals</button>
+        <button type="button" data-kind="preprint" aria-pressed="false">Preprints</button>
+      </div>
+    </div>
+    <div class="publication-search" hidden>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="10" cy="10" r="7"></circle>
+        <path d="M15 15l6 6"></path>
+      </svg>
+      <input
+        type="search"
+        aria-label="Search publications by title, author, venue, year or identifier"
+        placeholder="Search publications"
+        autocomplete="off"
+      >
+      <span role="status" aria-atomic="true"></span>
+    </div>
+  </header>
+  {% if page.description != blank %}
+    <p class="post-description">{{ page.description }}</p>
+  {% endif %}
+  <article>{{ content }}</article>
+</div>
+
+<script defer src="{{ '/assets/js/publication-filters.js' | relative_url | bust_file_cache }}"></script>
