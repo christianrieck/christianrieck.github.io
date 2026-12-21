@@ -3,6 +3,8 @@ layout: default
 ---
 {% assign activities = site.data.activities | sort: 'date' | reverse %}
 {% assign years = activities | group_by_exp: 'item', 'item.date | slice: 0, 4' %}
+{% assign reviews = activities | where: 'type', 'review' %}
+{% assign empty_list = '' | split: ',' %}
 {% assign resources = 'slides,video,program' | split: ',' %}
 
 <div class="post academic-activities">
@@ -15,6 +17,9 @@ layout: default
         <button type="button" data-filter="talk" aria-pressed="false">Talks</button>
         <button type="button" data-filter="organizer" aria-pressed="false">Organizing</button>
         <button type="button" data-filter="pc" data-short="PCs" aria-pressed="false">Program committees</button>
+        {% if reviews.size > 0 %}
+          <button type="button" data-filter="review" aria-pressed="false">Reviewing</button>
+        {% endif %}
         <button type="button" data-filter="workshop" data-short="Workshops" aria-pressed="false">Workshops &amp; seminars</button>
       </div>
     </div>
@@ -27,6 +32,8 @@ layout: default
       <h2 id="year-{{ year.name }}">{{ year.name }}</h2>
       {% for item in year.items %}
         {% case item.type %}
+          {% when 'review' %}
+            {% assign label = 'Reviewer' %}
           {% when 'pc' %}
             {% assign label = 'PC member' %}
           {% when 'organizer' %}
@@ -40,19 +47,30 @@ layout: default
         <div class="activity-row" data-types="{{ item.type | escape }} {{ item.also | join: ' ' | escape }}">
           <span class="activity-badge activity-{{ item.type | escape }}">{{ item.badge | default: label | escape }}</span>
           <div class="activity-body">
-            {% if item.committees %}
-              {% for committee in item.committees %}
+            {% assign venues = item.committees %}
+            {% if item.type == 'review' %}
+              {% assign venues = item.venues | default: empty_list %}
+              {% if item.journals %}{% assign venues = venues | concat: item.journals %}{% endif %}
+              {% if item.conferences %}{% assign venues = venues | concat: item.conferences %}{% endif %}
+            {% endif %}
+
+            {% if venues.size > 0 %}
+              {% for venue in venues %}
                 {% unless forloop.first %}
                   <span aria-hidden="true">·</span>
                 {% endunless %}
-                <a
-                  href="{{ committee.url | relative_url | escape }}"
-                  {% if committee.title %}
-                    title="{{ committee.title | escape }}"
-                  {% endif %}
-                >
-                  {{- committee.label | escape -}}
-                </a>
+                {% if venue.url %}
+                  <a
+                    href="{{ venue.url | relative_url | escape }}"
+                    {% if venue.title %}
+                      title="{{ venue.title | escape }}"
+                    {% endif %}
+                  >
+                    {{- venue.label | escape -}}
+                  </a>
+                {% else %}
+                  {{ venue.label | default: venue | escape }}
+                {% endif %}
               {% endfor %}
             {% elsif item.abstract and item.abstract != blank %}
               <details name="activity-abstracts" lang="{{ item.lang | default: site.lang | escape }}">

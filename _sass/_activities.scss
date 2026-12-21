@@ -168,6 +168,11 @@
       color: white;
     }
 
+    &.activity-review {
+      background: #38678a;
+      color: white;
+    }
+
     &.activity-pc {
       background: #839958;
       color: #0b1008;
@@ -220,7 +225,7 @@
   details p {
     font-size: 0.94rem;
     line-height: 1.55;
-    max-width: 74ch;
+    text-align: justify;
     margin: 0.52rem 0 0.58rem;
   }
 
