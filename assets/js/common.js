@@ -11,14 +11,23 @@ $(document).ready(function () {
   $("a").removeClass("waves-effect waves-light");
 
   // Publication abstracts and permalinks
-  function showAbstract(paper) {
-    document.querySelectorAll(".paper-abstract").forEach((abstract) => {
-      abstract.hidden = !paper?.contains(abstract);
+function showAbstract(paper) {
+  document.querySelectorAll(".paper-abstract").forEach((abstract) => {
+    abstract.hidden = !paper?.contains(abstract);
 
-      const title = abstract.closest(".col-sm").querySelector(".title a");
-      title.setAttribute("aria-expanded", String(!abstract.hidden));
-    });
-  }
+    const title = abstract.closest(".col-sm").querySelector(".title a");
+    title.setAttribute("aria-expanded", String(!abstract.hidden));
+
+    const action = abstract.hidden ? "Show" : "Hide";
+
+    title.setAttribute(
+      "title",
+      title.pathname === window.location.pathname
+        ? `${action} abstract · Right-click to copy permalink`
+        : `${action} abstract`
+    );
+  });
+}
 
   function openLinkedAbstract() {
     const paper = document.querySelector("ol.bibliography .col-sm:target");
