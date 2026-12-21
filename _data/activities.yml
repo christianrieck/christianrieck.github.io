@@ -79,7 +79,6 @@
   event: European Workshop on Computational Geometry (EuroCG)
   location: Hagen, Germany
   paper: disproving-venn-jocg
-  program: https://eurocg26.fernuni-hagen.de/program-thursday.html
   extra_url: https://eurocg26.fernuni-hagen.de/committees.html
   abstract: >-
     Can you always add one more curve to a simple Venn diagram and still have a simple
@@ -103,7 +102,6 @@
   title: Route wird berechnet … Wie Algorithmen kürzeste Wege finden
   event: Tag der Mathematik · Talk for high school students in German
   location: University of Kassel, Germany
-  program: https://www.uni-kassel.de/fb10/institute/mathematik/studium/tag-der-mathematik/programm-2026.html
   abstract: >-
     Warum führt uns das Navi manchmal auf einen Umweg? Wir betrachten eine Straßenkarte
     als Graphen und untersuchen, wie ein Algorithmus den kürzesten Weg findet,
@@ -135,7 +133,6 @@
   title: Flipping odd matchings in geometric and combinatorial settings
   event: Kolloquium über Kombinatorik
   location: Bielefeld University, Germany
-  program: https://www.kolkom.de/download/program/2025-Bielefeld-program.pdf
   paper: DBLP:conf/gd/AichholzerBD0PR25
   abstract: >-
     Pair up all but one vertex of a graph. In one move, the unpaired vertex takes the
