@@ -80,14 +80,14 @@
   type: talk
   badge: Guest lecture
   title: How to guard your most precious goods?
-  course: Geometric Algorithms
+  event: Geometric Algorithms
   location: TU Graz, Austria
 
 - date: "2026-06-16"
   type: talk
   badge: Guest lecture
   title: Venn diagrams, Euler diagrams, and the geometry of logic
-  course: Combinatoric Algorithms
+  event: Combinatoric Algorithms
   location: TU Graz, Austria
 
 - date: "2026-03-26"
@@ -158,7 +158,6 @@
     - label: Algorithmica
       title: Algorithmica
 
-
 - date: "2025-11-15"
   type: talk
   title: Flipping odd matchings in geometric and combinatorial settings
@@ -199,14 +198,14 @@
 - date: "2022-12-20"
   type: talk
   title: The dispersive art gallery problem
-  event: International Conference on Algorithms and Computation (ISSAC)
+  event: International Conference on Algorithms and Computation (ISAAC)
   location: Seoul, South Korea
   paper: DBLP:conf/isaac/RieckS22
 
 - date: "2021-12-07"
   type: talk
   title: Connected coordinated motion planning with bounded stretch
-  event: International Conference on Algorithms and Computation (ISSAC)
+  event: International Conference on Algorithms and Computation (ISAAC)
   location: Fukuoka, Japan
   paper: DBLP:conf/isaac/FeketeKKRS21
 
