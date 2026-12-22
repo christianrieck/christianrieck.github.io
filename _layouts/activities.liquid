@@ -4,27 +4,23 @@ layout: default
 {% assign activities = site.data.activities | sort: 'date' | reverse %}
 {% assign years = activities | group_by_exp: 'item', 'item.date | slice: 0, 4' %}
 {% assign reviews = activities | where: 'type', 'review' %}
-{% assign lectures = activities | where: 'type', 'lecture' %}
 {% assign empty_list = '' | split: ',' %}
 {% assign resources = 'slides,video,program' | split: ',' %}
 
 <div class="post academic-activities">
-  <header class="post-header activity-heading{% if lectures.size > 0 %} has-lectures{% endif %}">
+   <header class="post-header activity-heading">
     <h1 class="post-title">{{ page.title | escape }}</h1>
     <div class="activity-filters" hidden>
       <button type="button" class="activity-toggle" aria-expanded="false" aria-controls="activity-options">Filter</button>
       <div id="activity-options" role="group" aria-label="Filter activities">
         <button type="button" data-filter="all" aria-pressed="true">All</button>
         <button type="button" data-filter="talk" aria-pressed="false">Talks</button>
-        {% if lectures.size > 0 %}
-          <button type="button" data-filter="lecture" data-short="Lectures" aria-pressed="false">Guest lectures</button>
-        {% endif %}
-        <button type="button" data-filter="organizer" aria-pressed="false">Organizing</button>
         <button type="button" data-filter="pc" data-short="PCs" aria-pressed="false">Program committees</button>
         {% if reviews.size > 0 %}
           <button type="button" data-filter="review" aria-pressed="false">Reviewing</button>
         {% endif %}
-        <button type="button" data-filter="workshop" data-short="Workshops" aria-pressed="false">Workshops &amp; seminars</button>
+        <button type="button" data-filter="organizer" aria-pressed="false">Organizing</button>
+        <button type="button" data-filter="workshop" data-short="Workshops" aria-pressed="false">Workshops</button>
       </div>
     </div>
   </header>
@@ -36,8 +32,6 @@ layout: default
       <h2 id="year-{{ year.name }}">{{ year.name }}</h2>
       {% for item in year.items %}
         {% case item.type %}
-          {% when 'lecture' %}
-            {% assign label = 'Guest lecture' %}
           {% when 'review' %}
             {% assign label = 'Reviewer' %}
           {% when 'pc' %}
@@ -88,17 +82,7 @@ layout: default
             {% else %}
               <strong>{{ item.title | escape }}</strong>
             {% endif %}
-            {% if item.type == 'lecture' and item.course and item.course != blank %}
-              <div>
-                {% if item.course_url and item.course_url != blank %}
-                  <a href="{{ item.course_url | relative_url | escape }}">
-                    {{- item.course | escape -}}
-                  </a>
-                {% else %}
-                  {{ item.course | escape }}
-                {% endif %}
-              </div>
-            {% endif %}
+            
             {% if item.event %}
               <div>{{ item.event | escape }}</div>
             {% endif %}

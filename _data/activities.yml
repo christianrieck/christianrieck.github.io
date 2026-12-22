@@ -77,13 +77,15 @@
   paper: segment-watchman-routes
 
 - date: "2026-06-17"
-  type: lecture
+  type: talk
+  badge: Guest lecture
   title: How to guard your most precious goods?
   course: Geometric Algorithms
   location: TU Graz, Austria
 
 - date: "2026-06-16"
-  type: lecture
+  type: talk
+  badge: Guest lecture
   title: Venn diagrams, Euler diagrams, and the geometry of logic
   course: Combinatoric Algorithms
   location: TU Graz, Austria
@@ -207,3 +209,10 @@
   event: International Conference on Algorithms and Computation (ISSAC)
   location: Fukuoka, Japan
   paper: DBLP:conf/isaac/FeketeKKRS21
+
+- date: "2021-08-09"
+  type: talk
+  title: Particle-based assembly using precise global control
+  event: Algorithms and Data Structures Symposium (WADS)
+  location: Halifax, Nova Scotia, Canada
+  paper: DBLP:conf/wads/KellerRSS21
