@@ -104,5 +104,3 @@ This introductory course on machine learning covers fundamental concepts and alg
 
 - Mark de Berg, Otfried Cheong, Marc van Kreveld, Mark Overmars - Computational Geometry
 - Jiří Matoušek - Lectures on Discrete Geometry
-
-

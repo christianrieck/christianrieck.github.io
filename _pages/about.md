@@ -2,13 +2,13 @@
 layout: about
 title: About
 permalink: /
-subtitle: 
+# subtitle: 
 
 profile:
   align: right
   image: cr.jpg
   image_circular: false # crops the image to make it circular
-  more_info: 
+  # more_info: 
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true
@@ -21,8 +21,7 @@ announcements:
 
 Hi there! I am a postdoc at the <a href='https://www.mathematik.uni-kassel.de/Rieck'>University of Kassel</a> in the research group on discrete mathematics led by [Torsten Mütze](https://tmuetze.de/).
 
-My research interests are in theoretical computer science and discrete mathematics, particularly in computational geometry, graph theory, and combinatorics. 
-I am especially interested in reconfiguration and guarding problems arising in these areas.
+My research interests are in theoretical computer science and discrete mathematics, particularly in computational geometry, graph theory, and combinatorics. I am especially interested in reconfiguration and guarding problems arising in these areas.
 
 Keywords: Algorithms and complexity, graphs and geometry, geometric and combinatorial optimization, reconfiguration, guarding and covering, Hamiltonicity and tours.
 

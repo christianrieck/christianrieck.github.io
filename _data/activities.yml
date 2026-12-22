@@ -72,7 +72,7 @@
 - date: "2026-08-23"
   type: talk
   title: Segment watchman routes
-  event: International Symposium on Mathematical Foundations of Computer Science
+  event: International Symposium on Mathematical Foundations of Computer Science (MFCS)
   location: Paris, France
   paper: segment-watchman-routes
 
@@ -215,3 +215,4 @@
   event: Algorithms and Data Structures Symposium (WADS)
   location: Halifax, Nova Scotia, Canada
   paper: DBLP:conf/wads/KellerRSS21
+  

@@ -8,7 +8,7 @@ layout: default
 {% assign resources = 'slides,video,program' | split: ',' %}
 
 <div class="post academic-activities">
-   <header class="post-header activity-heading">
+  <header class="post-header activity-heading">
     <h1 class="post-title">{{ page.title | escape }}</h1>
     <div class="activity-filters" hidden>
       <button type="button" class="activity-toggle" aria-expanded="false" aria-controls="activity-options">Filter</button>
@@ -82,7 +82,7 @@ layout: default
             {% else %}
               <strong>{{ item.title | escape }}</strong>
             {% endif %}
-            
+
             {% if item.event %}
               <div>{{ item.event | escape }}</div>
             {% endif %}
