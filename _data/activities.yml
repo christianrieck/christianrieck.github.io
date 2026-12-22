@@ -121,6 +121,16 @@
       title: International Conference and Workshops on Algorithms and Computation
     - label: CCCG
       title: Canadian Conference on Computational Geometry
+    - label: ESA
+      title: European Symposium on Algorithms
+    - label: DCG
+      title: Discrete and Computational Geometry
+    - label: CGTA
+      title: "Computational Geometry: Theory and Applications"
+    - label: Algorithmica
+      title: Algorithmica
+    - label: AAMAS
+      title: Autonomous Agents and Multi-Agent Systems
 
 - date: "2025-11-15"
   type: talk
@@ -133,3 +143,15 @@
     place of a paired vertex, freeing that vertex for the next move. When can a sequence
     of these moves transform one matching into another? We study this question for
     general graphs and for points in the plane where the matching edges must never cross.
+
+- date: "2025"
+  type: review
+  venues:
+    - label: JoCG
+      title: Journal of Computational Geometry
+    - label: ISAAC
+      title: International Symposium on Algorithms and Computation
+    - label: ICALP
+      title: International Colloquium on Automata, Languages, and Programming
+    - label: GD
+      title: Graph Drawing and Network Visualization
