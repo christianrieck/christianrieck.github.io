@@ -69,6 +69,13 @@
   url: https://ggweek2026.science.uu.nl/
   location: Kasteel van Oijen, Netherlands
 
+- date: "2026-08-23"
+  type: talk
+  title: Segment watchman routes
+  event: International Symposium on Mathematical Foundations of Computer Science
+  location: Paris, France
+  paper: segment-watchman-routes
+
 - date: "2026-03-26"
   type: talk
   also: [pc, workshop]
@@ -149,6 +156,12 @@
     place of a paired vertex, freeing that vertex for the next move. When can a sequence
     of these moves transform one matching into another? We study this question for
     general graphs and for points in the plane where the matching edges must never cross.
+
+- date: "2025-09-29"
+  type: talk
+  title: On the art gallery problem and its variants
+  event: ITU Seminar on Algorithms and Complexity
+  location: Copenhagen, Denmark
 
 - date: "2025"
   type: review
