@@ -34,6 +34,9 @@
     - label: SoCG
       title: Symposium on Computational Geometry
       url: https://cgweek27.computational-geometry.org/
+    - label: EuroCG
+      title: European Workshop on Computational Geometry
+      url: https://eurocg2027.on.liu.se/
 
 - date: "2027"
   type: review
@@ -73,7 +76,6 @@
   event: European Workshop on Computational Geometry (EuroCG)
   location: Hagen, Germany
   paper: disproving-venn-jocg
-  extra_url: https://eurocg26.fernuni-hagen.de/committees.html
   abstract: >-
     Can you always add one more curve to a simple Venn diagram and still have a simple
     Venn diagram? A way to do this is to find a cycle that visits each region exactly
@@ -107,35 +109,39 @@
     - label: SEA
       title: Symposium on Experimental Algorithms
       url: https://sea2026.github.io/
+    - label: EuroCG
+      title: European Workshop on Computational Geometry
+      url: https://eurocg26.fernuni-hagen.de/
 
 - date: "2026"
   type: review
   venues:
     - label: SoCG
       title: Symposium on Computational Geometry
+    - label: ESA
+      title: European Symposium on Algorithms
     - label: LATIN
       title: Latin American Theoretical Informatics Symposium
     - label: SWAT
       title: Scandinavian Symposium on Algorithm Theory
-    - label: WALCOM
-      title: International Conference and Workshops on Algorithms and Computation
     - label: CCCG
       title: Canadian Conference on Computational Geometry
-    - label: ESA
-      title: European Symposium on Algorithms
+    - label: AAMAS
+      title: Autonomous Agents and Multi-Agent Systems
+    - label: WALCOM
+      title: International Conference and Workshops on Algorithms and Computation
     - label: DCG
       title: Discrete and Computational Geometry
     - label: CGTA
       title: "Computational Geometry: Theory and Applications"
     - label: Algorithmica
       title: Algorithmica
-    - label: AAMAS
-      title: Autonomous Agents and Multi-Agent Systems
+
 
 - date: "2025-11-15"
   type: talk
   title: Flipping odd matchings in geometric and combinatorial settings
-  event: Kolloquium über Kombinatorik
+  event: Colloquium on Combinatorics (KOLKOM)
   location: Bielefeld University, Germany
   paper: DBLP:conf/gd/AichholzerBD0PR25
   abstract: >-
