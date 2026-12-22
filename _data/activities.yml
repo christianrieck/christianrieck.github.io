@@ -76,6 +76,18 @@
   location: Paris, France
   paper: segment-watchman-routes
 
+- date: "2026-06-17"
+  type: lecture
+  title: How to guard your most precious goods?
+  course: Geometric Algorithms
+  location: TU Graz, Austria
+
+- date: "2026-06-16"
+  type: lecture
+  title: Venn diagrams, Euler diagrams, and the geometry of logic
+  course: Combinatoric Algorithms
+  location: TU Graz, Austria
+
 - date: "2026-03-26"
   type: talk
   also: [pc, workshop]
@@ -174,3 +186,24 @@
       title: International Colloquium on Automata, Languages, and Programming
     - label: GD
       title: Graph Drawing and Network Visualization
+
+- date: "2024-07-17"
+  type: talk
+  title: Dispersive vertex guarding for simple and non-simple polygons
+  event: Canadian Conference on Computational Geometry (CCCG)
+  location: St. Catharines, Ontario, Canada
+  paper: DBLP:conf/cccg/FeketeMRSS24
+
+- date: "2022-12-20"
+  type: talk
+  title: The dispersive art gallery problem
+  event: International Conference on Algorithms and Computation (ISSAC)
+  location: Seoul, South Korea
+  paper: DBLP:conf/isaac/RieckS22
+
+- date: "2021-12-07"
+  type: talk
+  title: Connected coordinated motion planning with bounded stretch
+  event: International Conference on Algorithms and Computation (ISSAC)
+  location: Fukuoka, Japan
+  paper: DBLP:conf/isaac/FeketeKKRS21
