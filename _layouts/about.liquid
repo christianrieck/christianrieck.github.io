@@ -41,25 +41,37 @@ layout: default
             <div class="contact-icons">
               {% assign socials = site.data.socials %}
 
-                <a href="{{ socials.dblp_url }}"
-                  title="DBLP" aria-label="DBLP">
-                  <i class="ai ai-dblp" aria-hidden="true"></i>
-                </a>
+              <a
+                href="{{ socials.dblp_url }}"
+                title="DBLP"
+                aria-label="DBLP"
+              >
+                <i class="ai ai-dblp" aria-hidden="true"></i>
+              </a>
 
-                <a href="https://scholar.google.com/citations?user={{ socials.scholar_userid }}"
-                  title="Google Scholar" aria-label="Google Scholar">
-                  <i class="ai ai-google-scholar" aria-hidden="true"></i>
-                </a>
+              <a
+                href="https://scholar.google.com/citations?user={{ socials.scholar_userid }}"
+                title="Google Scholar"
+                aria-label="Google Scholar"
+              >
+                <i class="ai ai-google-scholar" aria-hidden="true"></i>
+              </a>
 
-                <a href="https://orcid.org/{{ socials.orcid_id }}"
-                  title="ORCID" aria-label="ORCID">
-                  <i class="ai ai-orcid" aria-hidden="true"></i>
-                </a>
+              <a
+                href="https://orcid.org/{{ socials.orcid_id }}"
+                title="ORCID"
+                aria-label="ORCID"
+              >
+                <i class="ai ai-orcid" aria-hidden="true"></i>
+              </a>
 
-                <a href="https://arxiv.org/a/{{ socials.arxiv_id }}.html"
-                  title="arXiv" aria-label="arXiv">
-                  <i class="ai ai-arxiv" aria-hidden="true"></i>
-                </a>
+              <a
+                href="https://arxiv.org/a/{{ socials.arxiv_id }}.html"
+                title="arXiv"
+                aria-label="arXiv"
+              >
+                <i class="ai ai-arxiv" aria-hidden="true"></i>
+              </a>
             </div>
             <div class="contact-note">{{ site.contact_note }}</div>
           </div>

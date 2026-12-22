@@ -2,7 +2,7 @@
 ---
 <div class="row">
   {% if site.enable_publication_thumbnails %}
-<div class="col-sm-auto abbr" style="width: 115px;">
+    <div class="col-sm-auto abbr" style="width: 115px;">
       {%- if entry.abbr -%}
         {%- if site.data.venues[entry.abbr] -%}
           {% assign venue_style = null %}
@@ -46,11 +46,13 @@
   {% endif %}
 
   <!-- Entry bib key -->
-<div id="{{ entry.key }}" class="col-sm">
+  <div id="{{ entry.key }}" class="col-sm">
     <!-- Title -->
     <div class="title">
-      <a href="{{ '/publications/' | relative_url }}#{{ entry.key }}"
-        title="Permanent link to this publication">
+      <a
+        href="{{ '/publications/' | relative_url }}#{{ entry.key }}"
+        title="Permanent link to this publication"
+      >
         {{ entry.title }}
       </a>
     </div>
@@ -82,23 +84,23 @@
           {%- endif %}
         {% endif %}
         <span class="author-name">
-        {%- if forloop.length > 1 and forloop.last %}and {% endif -%}
-        {%- if author_is_self -%}
-          <em>
-            {{- author.first }}
-            {{ author_last_html -}}
-          </em>
-        {%- else -%}
-          {%- if coauthor_url -%}
-            <a href="{{ coauthor_url }}">
+          {%- if forloop.length > 1 and forloop.last %}and {% endif -%}
+          {%- if author_is_self -%}
+            <em>
               {{- author.first }}
               {{ author_last_html -}}
-            </a>
+            </em>
           {%- else -%}
-            {{- author.first }}
-            {{ author_last_html -}}
-          {% endif %}
-        {%- endif -%}
+            {%- if coauthor_url -%}
+              <a href="{{ coauthor_url }}">
+                {{- author.first }}
+                {{ author_last_html -}}
+              </a>
+            {%- else -%}
+              {{- author.first }}
+              {{ author_last_html -}}
+            {% endif %}
+          {%- endif -%}
         </span>
       {%- endfor %}
 
@@ -133,7 +135,7 @@
     {% assign entrymonth = '' %}
     {% if entry.month %}
       {% capture entrymonth %}{{ " " }}{{ entry.month | capitalize }}{% endcapture %}
-    {% endif %} 
+    {% endif %}
     {% assign entryyear = '' %}
     {% if entry.year %}
       {% capture entryyear %}{{ " " }}{{ entry.year }}{% endcapture %}
@@ -178,27 +180,35 @@
     <!-- Links/Buttons -->
     <div class="links">
       {% if entry.doi %}
-        <a href="https://doi.org/{{ entry.doi }}"
+        <a
+          href="https://doi.org/{{ entry.doi }}"
           class="btn btn-sm z-depth-0 identifier"
-          title="DOI: {{ entry.doi }}">
+          title="DOI: {{ entry.doi }}"
+        >
           <i class="ai ai-doi ai-lg mr-1" aria-hidden="true"></i>
           {{ entry.shortvenue | default: 'DOI' }}
         </a>
       {% endif %}
       {% if entry.url %}
-        <a href="{{ entry.url }}"
+        <a
+          href="{{ entry.url }}"
           class="btn btn-sm z-depth-0 identifier"
-          title="{{ entry.url }}">
-          <i class="fa-solid fa-arrow-up-right-from-square mr-1"
-            aria-hidden="true"></i>
+          title="{{ entry.url }}"
+        >
+          <i
+            class="fa-solid fa-arrow-up-right-from-square mr-1"
+            aria-hidden="true"
+          ></i>
           {{ entry.shortvenue | default: 'URL' }}
         </a>
       {% endif %}
       {% if entry.arxiv %}
-        <a href="https://arxiv.org/abs/{{ entry.arxiv }}"
+        <a
+          href="https://arxiv.org/abs/{{ entry.arxiv }}"
           class="btn btn-sm z-depth-0"
           title="arXiv: {{ entry.arxiv }}"
-          aria-label="arXiv {{ entry.arxiv }}">
+          aria-label="arXiv {{ entry.arxiv }}"
+        >
           <i class="ai ai-arxiv ai-lg mr-1" aria-hidden="true"></i>
           {{ entry.arxiv }}
         </a>
@@ -259,10 +269,12 @@
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
       {% for version in site.data.version_links[entry.key] %}
-        <a href="{{ '/publications/' | relative_url }}#{{ version.key | escape }}"
-           class="btn btn-sm z-depth-0 identifier"
-           title="{{ version.kind }} version"
-           aria-label="{{ version.kind }} version at {{ version.label | escape }}">
+        <a
+          href="{{ '/publications/' | relative_url }}#{{ version.key | escape }}"
+          class="btn btn-sm z-depth-0 identifier"
+          title="{{ version.kind }} version"
+          aria-label="{{ version.kind }} version at {{ version.label | escape }}"
+        >
           <i class="fa-solid fa-arrow-right-arrow-left mr-1" aria-hidden="true"></i>
           {{ version.label | escape }}
         </a>
@@ -399,7 +411,7 @@
       <div class="bibtex hidden">
         {% highlight bibtex %}
         {{- entry.bibtex | hideCustomBibtex -}}
-        {% endhighlight %}
+      {% endhighlight %}
       </div>
     {% endif %}
 

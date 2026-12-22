@@ -121,12 +121,12 @@ layout: default
                 {% for resource in resources %}
                   {% if item[resource] %}
                     {% assign resource_url = item[resource] %}
-                      {% if resource == 'slides' %}
-                        {% unless resource_url contains '://' %}
-                          {% assign resource_url = resource_url | prepend: '/assets/pdf/' %}
-                        {% endunless %}
-                      {% endif %}
-                      <a href="{{ resource_url | relative_url | escape }}">
+                    {% if resource == 'slides' %}
+                      {% unless resource_url contains '://' %}
+                        {% assign resource_url = resource_url | prepend: '/assets/pdf/' %}
+                      {% endunless %}
+                    {% endif %}
+                    <a href="{{ resource_url | relative_url | escape }}">
                       <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
                       {{ resource | capitalize }}
                     </a>

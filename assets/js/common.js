@@ -22,9 +22,7 @@ $(document).ready(function () {
 
       title.setAttribute(
         "title",
-        title.pathname === window.location.pathname
-          ? `${action} abstract · Right-click to copy permalink`
-          : `${action} abstract`
+        title.pathname === window.location.pathname ? `${action} abstract · Right-click to copy permalink` : `${action} abstract`
       );
     });
   }
