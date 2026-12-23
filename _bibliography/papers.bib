@@ -19,14 +19,14 @@
   doi          = {10.20382/jocg.v18i2a1},
   selected     = {true},
   invitation   = {special issue},
-  abstract     = {In 1984, Winkler conjectured that every simple Venn diagram with n curves can be extended to a simple Venn diagram with n+1 curves. 
+  abstract     = {In 1984, Winkler conjectured that every simple Venn diagram with $n$ curves can be extended to a simple Venn diagram with $n+1$ curves. 
     His conjecture is equivalent to the statement that the dual graph of the arrangement graph of any simple Venn diagram has a Hamilton cycle. 
-    In this work, we construct counterexamples to Winkler’s conjecture for all n≥6. 
-    As part of this proof, we computed all 3.430.404 simple Venn diagrams with n=6 curves (even their number was not previously known), among which we found 72 counterexamples. 
-    We also construct monotone Venn diagrams, i.e., diagrams that can be drawn with n convex curves, that are not extendable, for all n≥7.
+    In this work, we construct counterexamples to Winkler’s conjecture for all $n\geq 6$. 
+    As part of this proof, we computed all 3.430.404 simple Venn diagrams with $n=6$ curves (even their number was not previously known), among which we found 72 counterexamples. 
+    We also construct monotone Venn diagrams, i.e., diagrams that can be drawn with n convex curves, that are not extendable, for all $n\geq 7$.
     Furthermore, we also disprove another conjecture about the Hamiltonicity of the arrangement graph of a Venn diagram. 
     Specifically, while working on Winkler’s conjecture, Pruesse and Ruskey proved that this graph has a Hamilton cycle for every simple Venn diagram with n curves, and conjectured that this also holds for non-simple diagrams. 
-    We construct counterexamples to this conjecture for all n≥4.}
+    We construct counterexamples to this conjecture for all $n\geq 4$.}
 }
 
 ----
@@ -129,7 +129,7 @@
   arxiv        = {2603.05205},
   abstract     = {We study the problem of reconfiguring plane spanning trees on point sets in the plane in convex position. 
     A flip is a reconfiguration step in which one edge of a tree is replaced with another, yielding again a plane spanning tree. 
-    For a given point set P, the flip graph has a vertex for each plane spanning tree on P, and an edge between any two trees that differ by a single flip. 
+    For a given point set $P$, the flip graph has a vertex for each plane spanning tree on $P$, and an edge between any two trees that differ by a single flip. 
     The flip distance between two trees is the length of a shortest path between them in the flip graph, that is, the minimum number of flips needed to transform one tree into the other.
     We study structural properties of shortest flip sequences. 
     Over the years, several conjectures have been proposed regarding these sequences. 
@@ -252,7 +252,14 @@
 	year         = {2026},
   pages        = {22:1--22:16},
 	arxiv        = {2503.18554},
-  doi          = {10.4230/LIPIcs.SoCG.2026.22}
+  doi          = {10.4230/LIPIcs.SoCG.2026.22},
+  abstract     = {In 1984, Winkler conjectured that every simple Venn diagram with $n$ curves can be extended to a simple Venn diagram with $n+1$ curves. 
+    This conjecture is equivalent to the statement that the dual graph of any simple Venn diagram has a Hamilton cycle. 
+    In this work, we construct counterexamples to Winkler’s conjecture for all $n\geq 6$. 
+    As part of this proof, we computed all 3.430.404 simple Venn diagrams with $n = 6$ curves (even their number was not previously known), among which we found 72 counterexamples.
+    We also disprove another conjecture about the Hamiltonicity of the arrangement graph of a Venn diagram. 
+    Specifically, while working on Winkler’s conjecture, Pruesse and Ruskey proved that this graph has a Hamilton cycle for every simple Venn diagram with $n$ curves, and conjectured that this also holds for non-simple diagrams. 
+    We construct counterexamples to this conjecture for all $n\geq 4$.}
 }
 
 @inproceedings{doi:10.1137/1.9781611978971.222,
@@ -369,7 +376,12 @@
   pages        = {572--593},
   year         = {2025},
   doi          = {10.1007/S00453-024-01292-7},
-  invitation   = {special issue}
+  invitation   = {special issue},
+  abstract     = {We study the Art Gallery Problem under $k$-hop visibility in polyominoes. 
+    In this visibility model, two unit squares of a polyomino can see each other if and only if the shortest path between the respective vertices in the dual graph of the polyomino has length at most $k$. 
+    In this paper, we show that the VC dimension of this problem is 3 in simple polyominoes, and 4 in polyominoes with holes. 
+    Furthermore, we provide a reduction from Planar Monotone 3Sat, thereby showing that the problem is NP-complete even in thin polyominoes (i.e., polyominoes that do not a contain a $2\times 2$ block of cells). 
+    Complementarily, we present a linear-time 4-approximation algorithm for simple 2-thin polyominoes (which do not contain a $3\times 3$ block of cells) for all $k\in \mathbb{N}$.}
 }
 
 @inproceedings{DBLP:conf/icalp/Fekete0RRS25,
@@ -415,7 +427,11 @@
   pages        = {2260--2266},
   year         = {2025},
   doi          = {10.1109/CASE58245.2025.11163739},
-  arxiv 	     = {2506.23333}
+  arxiv 	     = {2506.23333},
+  abstract     = {We implement and evaluate different methods for the reconfiguration of a connected arrangement of tiles into a desired target shape, using a single active robot that can move along the tile structure. 
+    This robot can pick up, carry, or drop off one tile at a time, but it must maintain a single connected configuration at all times.
+    Becker et al. (CCCG 2025) recently proposed an algorithm that uses histograms as canonical intermediate configurations, guaranteeing performance within a constant factor of the optimal solution if the start and target configuration are well-separated. 
+    We implement and evaluate this algorithm, both in a simulated and practical setting, using an inchworm type robot to compare it with two existing heuristic algorithms.}
 }
 
 @inproceedings{DBLP:conf/cccg/BeckerFFKKKRSS25,
@@ -453,7 +469,12 @@
   pages        = {28:1--28:17},
   year         = {2025},
   doi          = {10.4230/LIPICS.ESA.2025.28},
-  arxiv        = {2412.05523}
+  arxiv        = {2412.05523},
+  abstract     = {We consider algorithmic problems motivated by modular robotic reconfiguration in the sliding square model, in which we are given n square-shaped modules in a (labeled or unlabeled) start configuration and need to find a schedule of sliding moves to transform it into a desired goal configuration, maintaining connectivity of the configuration at all times. 
+    Recent work has aimed at minimizing the total number of moves, resulting in fully sequential schedules that can perform reconfiguration in $\mathcal{O}(n^2)$ moves, or $\mathcal{O}(nP)$ for arrangements of bounding box perimeter size $P$.
+    We provide first results in the sliding square model that exploit parallel motion, performing reconfiguration in worst-case optimal makespan of $\mathcal{O}(P)$. 
+    We also provide tight bounds on the complexity of the problem by showing that even deciding the possibility of reconfiguration within makespan 1 is NP-complete in the unlabeled case. 
+    In the labeled variant, we note that deciding the same for makespan 2 is NP-complete, while makespan 1 is straightforward.}
 }
 
 @inproceedings{DBLP:conf/gd/AichholzerBD0PR25,
@@ -471,7 +492,16 @@
   pages        = {12:1--12:18},
   year         = {2025},
   doi          = {10.4230/LIPICS.GD.2025.12},
-  arxiv        = {2508.18457}
+  arxiv        = {2508.18457},
+  abstract     = {We study the problem of reconfiguring odd matchings, that is, matchings that cover all but a single vertex. 
+    Our reconfiguration operation is a so-called flip where the unmatched vertex of the first matching gets matched, while consequently another vertex becomes unmatched. 
+    We consider two distinct settings: the geometric setting, in which the vertices are points embedded in the plane and all occurring odd matchings are crossing-free, and a combinatorial setting, in which we consider odd matchings in general graphs.
+    For the latter setting, we provide a complete polynomial time checkable characterization of graphs in which any two odd matchings can be reconfigured into each another. 
+    This complements the previously known result that the flip graph is always connected in the geometric setting [Oswin Aichholzer et al., 2025]. 
+    In the combinatorial setting, we prove that the diameter of the flip graph, if connected, is linear in the number of vertices. 
+    Furthermore, we establish that deciding whether there exists a flip sequence of length k transforming one given matching into another is NP-complete in both the combinatorial and the geometric settings. 
+    To prove the latter, we introduce a framework that allows us to transform partial order types into general position with only polynomial overhead. 
+    Finally, we demonstrate that when parameterized by the flip distance $k$, the problem is fixed-parameter tractable (FPT) in the geometric setting when restricted to convex point sets.}
 }
 
 @inproceedings{DBLP:conf/mfcs/FeketeKKMRS25,
@@ -488,7 +518,19 @@
   pages        = {46:1--46:17},
   year         = {2025},
   doi          = {10.4230/LIPICS.MFCS.2025.46},
-  arxiv        = {2506.21307}
+  arxiv        = {2506.21307},
+  abstract     = {We investigate the Dispersive Art Gallery Problem with vertex guards and rectangular visibility (r-visibility) for a class of orthogonal polygons that reflect the properties of real-world floor plans: 
+    these office-like polygons consist of rectangular rooms and corridors. 
+    In the dispersive variant of the Art Gallery Problem, the objective is not to minimize the number of guards but to maximize the minimum geodesic $L_1$-distance between any two guards, called the dispersion distance. 
+    Our main contributions are as follows. 
+    We prove that determining whether a vertex guard set can achieve a dispersion distance of 4 in office-like polygons is NP-complete, where vertices of the polygon are restricted to integer coordinates. 
+    Additionally, we present a simple worst-case optimal algorithm that guarantees a dispersion distance of 3 in polynomial time. 
+    Our complexity result extends to polyominoes, resolving an open question posed by Rieck and Scheffer (Comp. Geom. 2024). 
+    When vertex coordinates are allowed to be rational, we establish analogous results, proving that achieving a dispersion distance of $2+\epsilon$ is NP-hard for any $\epsilon > 0$, while the classic Art Gallery Problem remains solvable in polynomial time for this class of polygons. 
+    Furthermore, we give a straightforward polynomial-time algorithm that computes worst-case optimal solutions with a dispersion distance 2.
+    On the other hand, for the more restricted class of hole-free independent office-like polygons, we propose a dynamic programming approach that computes optimal solutions. 
+    Moreover, we demonstrate that the problem is practically tractable for arbitrary orthogonal polygons. 
+    To this end, we compare solvers based on SAT, CP, and MIP formulations. Notably, SAT solvers efficiently compute optimal solutions for randomly generated instances with up to 1600 vertices in under 15s.}
 }
 
 @inproceedings{eurocg25-004,
@@ -570,10 +612,10 @@
   abstract     = {When considering motion planning for a swarm of n labeled robots, we need to rearrange a given start configuration into a desired target configuration via a sequence of parallel, collision-free moves. 
     The objective is to reach the new configuration in a minimum amount of time. 
     Problems of this type have been considered before, with recent notable results achieving constant stretch for parallel reconfiguration: 
-    If mapping the start configuration to the target configuration requires a maximum Manhattan distance of d, the total duration of an overall schedule can be bounded to O(d), which is optimal up to constant factors. 
+    If mapping the start configuration to the target configuration requires a maximum Manhattan distance of $d$, the total duration of an overall schedule can be bounded to $O(d)$, which is optimal up to constant factors. 
     An important constraint for coordinated reconfiguration is to keep the swarm connected after each time step. 
     In previous work, constant stretch could only be achieved if disconnected reconfiguration is allowed, or for scaled configurations of unlabeled robots; on the other hand, the existence of non-constant lower bounds on the stretch factor was unknown. 
-    We resolve these major open problems by (1) establishing a lower bound of O(sqrt(n)) for connected, labeled reconfiguration and, most importantly, by (2) proving that for scaled arrangements, constant stretch for connected, labeled reconfiguration can be achieved. 
+    We resolve these major open problems by (1) establishing a lower bound of $O(\sqrt(n))$ for connected, labeled reconfiguration and, most importantly, by (2) proving that for scaled arrangements, constant stretch for connected, labeled reconfiguration can be achieved. 
     In addition, we show that (3) it is NP-complete to decide whether a makespan of 2 can be achieved, while it is possible to check in polynomial time whether a schedule of makespan 1 exists.}
 }
 
@@ -593,9 +635,9 @@
     In this variant we are not interested in guard sets of smallest cardinality, but in guard sets with largest possible distances between these guards. 
     To the best of our knowledge, this variant has not been considered before. 
     We call it the Dispersive Art Gallery Problem. 
-    In particular, in the dispersive art gallery problem we are given a polygon P and a real number ℓ, and want to decide whether P has a guard set such that every pair of guards in this set is at least a distance of ℓ apart.
+    In particular, in the dispersive art gallery problem we are given a polygon $P$ and a real number $\ell$, and want to decide whether $P$ has a guard set such that every pair of guards in this set is at least a distance of $\ell$ apart.
     In this paper, we study the vertex guard variant of this problem for the class of polyominoes. 
-    We consider rectangular visibility and distances as geodesics in the L1-metric. 
+    We consider rectangular visibility and distances as geodesics in the $L_1$-metric. 
     Our results are as follows. 
     We give a (simple) thin polyomino such that every guard set has minimum pairwise distances of at most 3. 
     On the positive side, we describe an algorithm that computes guard sets for simple polyominoes that match this upper bound, i.e., the algorithm constructs worst-case optimal solutions. 
