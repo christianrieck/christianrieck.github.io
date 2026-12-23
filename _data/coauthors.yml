@@ -1,3 +1,7 @@
+"abdel-rahman":
+  - firstname: ["Amira"]
+    url: https://www.amiraabdelrahman.com/home/
+
 "aichholzer":
   - firstname: ["Oswin"]
     url: https://www.tugraz.at/institute/atcs/people/oswin-aichholzer
@@ -102,6 +106,10 @@
   - firstname: ["Torsten"]
     url: http://tmuetze.de/
 
+"niehs":
+  - firstname: ["Eike"]
+    url: https://www.tu-braunschweig.de/en/elenia/institute/team/research-staff/eike-niehs/
+
 "nilsson":
   - firstname: ["Bengt J."]
     url: https://mau.se/en/persons/bengt.nilsson.ts/
@@ -109,6 +117,10 @@
 "perk":
   - firstname: ["Michael"]
     url: https://www.ibr.cs.tu-bs.de/users/mperk/
+
+"perz":
+  - firstname: ["Daniel"]
+    url: https://www.mff.cuni.cz/en/faculty/organizational-structure/people?hdl=20003
 
 "piranda":
   - firstname: ["Benoit", "Benoît"]
@@ -127,6 +139,10 @@
 "schneider":
   - firstname: ["Samuel"]
     url: https://i11www.iti.kit.edu/members/samuel_schneider/index
+
+"seweryn":
+  - firstname: ["Michał T.", "Michał"]
+    url: https://tcs.uj.edu.pl/en-GB/pracownicy/wizytowka?person_id=Michal_Seweryn
 
 "stock":
   - firstname: ["Frederick"]
