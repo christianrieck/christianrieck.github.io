@@ -451,7 +451,12 @@
   pages        = {322--330},
   year         = {2025},
   url          = {https://cccg.ca/proceedings/2025/CCCG2025-Proceedings.pdf#doc7A3.3},
-  arxiv        = {2502.09299}
+  arxiv        = {2502.09299},
+  abstract     = {We consider the problem of reconfiguring a two-dimensional connected grid arrangement of passive building blocks from a start configuration to a goal configuration, using a single active robot that can move on the tiles, remove individual tiles from a given location and physically move them to a new position by walking on the remaining configuration. 
+    The objective is to determine a schedule that minimizes the overall makespan, while keeping the tile configuration connected. 
+    We provide both negative and positive results. 
+    (1) We generalize the problem by introducing weighted movement costs, which can vary depending on whether tiles are carried or not, and prove that this variant is NP-hard.
+    (2) We give a polynomial-time constant-factor approximation algorithm for the case of disjoint start and target bounding boxes, which additionally yields optimal carry distance for 2-scaled instances.}
 }
 
 @inproceedings{DBLP:conf/esa/AkitayaF0MRSW25,
@@ -612,10 +617,10 @@
   abstract     = {When considering motion planning for a swarm of n labeled robots, we need to rearrange a given start configuration into a desired target configuration via a sequence of parallel, collision-free moves. 
     The objective is to reach the new configuration in a minimum amount of time. 
     Problems of this type have been considered before, with recent notable results achieving constant stretch for parallel reconfiguration: 
-    If mapping the start configuration to the target configuration requires a maximum Manhattan distance of $d$, the total duration of an overall schedule can be bounded to $O(d)$, which is optimal up to constant factors. 
+    If mapping the start configuration to the target configuration requires a maximum Manhattan distance of $d$, the total duration of an overall schedule can be bounded to $\mathcal{O}(d)$, which is optimal up to constant factors. 
     An important constraint for coordinated reconfiguration is to keep the swarm connected after each time step. 
     In previous work, constant stretch could only be achieved if disconnected reconfiguration is allowed, or for scaled configurations of unlabeled robots; on the other hand, the existence of non-constant lower bounds on the stretch factor was unknown. 
-    We resolve these major open problems by (1) establishing a lower bound of $O(\sqrt(n))$ for connected, labeled reconfiguration and, most importantly, by (2) proving that for scaled arrangements, constant stretch for connected, labeled reconfiguration can be achieved. 
+    We resolve these major open problems by (1) establishing a lower bound of $\mathcal{O}(\sqrt{n})$ for connected, labeled reconfiguration and, most importantly, by (2) proving that for scaled arrangements, constant stretch for connected, labeled reconfiguration can be achieved. 
     In addition, we show that (3) it is NP-complete to decide whether a makespan of 2 can be achieved, while it is possible to check in polynomial time whether a schedule of makespan 1 exists.}
 }
 
@@ -660,7 +665,12 @@
   pages        = {33--40},
   year         = {2024},
   url          = {https://cccg.ca/proceedings/2024/CCCG_2024_proceedings.pdf#section.0.4},
-  arxiv        = {2406.05861}
+  arxiv        = {2406.05861},
+  abstract     = {We study the Dispersive Art Gallery Problem with vertex guards: 
+    Given a polygon $P$, with pairwise geodesic Euclidean vertex distance of at least 1, and a rational number $\ell$; decide whether there is a set of vertex guards such that $P$ is guarded, and the minimum geodesic Euclidean distance between any two guards (the so-called dispersion distance) is at least $\ell$.
+    We show that it is NP-complete to decide whether a polygon with holes has a set of vertex guards with dispersion distance 2. 
+    On the other hand, we provide an algorithm that places vertex guards in simple polygons at dispersion distance at least 2. 
+    This result is tight, as there are simple polygons in which any vertex guard set has a dispersion distance of at most 2.}
 }
 
 @inproceedings{DBLP:conf/icra/GarciaY0RFB24,
@@ -678,7 +688,12 @@
   pages        = {8735--8741},
   year         = {2024},
   doi          = {10.1109/ICRA57147.2024.10611057},
-  arxiv        = {2211.09198}
+  arxiv        = {2211.09198},
+  abstract     = {We present progress on the problem of reconfiguring a 2D arrangement of building material by a cooperative group of robots. 
+    These robots must avoid collisions, deadlocks, and are subjected to the constraint of maintaining connectivity of the structure. 
+    We develop two reconfiguration methods, one based on spatio-temporal planning, and one based on target swapping, to increase building efficiency. 
+    The first method can significantly reduce planning times compared to other multi-robot planners. 
+    The second method helps to reduce the amount of time robots spend waiting for paths to be cleared, and the overall distance traveled by the robots.}
 }
 
 @inproceedings{DBLP:conf/isaac/FeketeK0NRS24,
@@ -696,7 +711,14 @@
   pages        = {29:1--29:15},
   year         = {2024},
   doi          = {10.4230/LIPICS.ISAAC.2024.29},
-  arxiv        = {2409.06486}
+  arxiv        = {2409.06486},
+  abstract     = {We study Multi-Agent Path Finding for arrangements of labeled agents in the interior of a simply connected domain: 
+    Given a unique start and target position for each agent, the goal is to find a sequence of parallel, collision-free agent motions that minimizes the overall time (the makespan) until all agents have reached their respective targets. 
+    A natural case is that of a simply connected polygonal domain with axis-parallel boundaries and integer coordinates, i.e., a simple polyomino, which amounts to a simply connected union of lattice unit squares or cells. 
+    We focus on the particularly challenging setting of densely packed agents, i.e., one per cell, which strongly restricts the mobility of agents, and requires intricate coordination of motion.
+    We provide a variety of novel results for this problem, including (1) a characterization of polyominoes in which a reconfiguration plan is guaranteed to exist; (2) a characterization of shape parameters that induce worst-case bounds on the makespan; (3) a suite of algorithms to achieve asymptotically worst-case optimal performance with respect to the achievable stretch for cases with severely limited maneuverability. 
+    This corresponds to bounding the ratio between obtained makespan and the lower bound provided by the max-min distance between the start and target position of any agent and our shape parameters.
+    Our results extend findings by Demaine et al. (SICOMP 2019) who investigated the problem for solid rectangular domains, and in the closely related field of Permutation Routing, as presented by Alpert et al. (Comp. Geom. 2022) for convex pieces of grid graphs.}
 }
 
 @inproceedings{DBLP:conf/latin/FiltserKNRS24,
@@ -712,7 +734,12 @@
   pages        = {288--302},
   year         = {2024},
   doi          = {10.1007/978-3-031-55598-5\_19},
-  arxiv        = {2308.00334}
+  arxiv        = {2308.00334},
+  abstract     = {We study the Art Gallery Problem under $k$-hop visibility in polyominoes. 
+    In this visibility model, two unit squares of a polyomino can see each other if and only if the shortest path between the respective vertices in the dual graph of the polyomino has length at most $k$.
+    In this paper, we show that the VC dimension of this problem is 3 in simple polyominoes, and 4 in polyominoes with holes. 
+    Furthermore, we provide a reduction from Planar Monotone 3Sat, thereby showing that the problem is NP-complete even in thin polyominoes (i.e., polyominoes that do not a contain a $2\times 2$ block of cells). 
+    Complementarily, we present a linear-time 4-approximation algorithm for simple 2-thin polyominoes (which do not contain a $3\times 3$ block of cells) for all $k\in \mathbb{N}$.}
 }
 
 @inproceedings{DBLP:conf/wg/KleistKR24,
@@ -726,7 +753,16 @@
   pages        = {327--342},
   year         = {2024},
   doi          = {10.1007/978-3-031-75409-8\_23},
-  arxiv        = {2407.03912}
+  arxiv        = {2407.03912},
+  abstract     = {Flip graphs of non-crossing configurations in the plane are widely studied objects, e.g., flip graph of triangulations, spanning trees, Hamiltonian cycles, and perfect matchings. 
+    Typically, it is an easy exercise to prove connectivity of a flip graph. 
+    In stark contrast, the connectivity of the flip graph of plane spanning paths on point sets in general position has been an open problem for more than 16 years.
+    In order to provide new insights, we investigate certain induced subgraphs. 
+    Firstly, we provide tight bounds on the diameter and the radius of the flip graph of spanning paths on points in convex position with one fixed endpoint. 
+    Secondly, we show that so-called suffix-independent paths induce a connected subgraph. 
+    Consequently, to answer the open problem affirmatively, it suffices to show that each path can be flipped to some suffix-independent path. 
+    Lastly, we investigate paths where one endpoint is fixed and provide tools to flip to suffix-independent paths. 
+    We show that these tools are strong enough to show connectivity of the flip graph of plane spanning paths on point sets with at most two convex layers.}
 }
 
 ----
@@ -747,7 +783,15 @@
   number       = {2},
   pages        = {},
   year         = {2023},
-  doi          = {10.1007/S10458-023-09626-5}
+  doi          = {10.1007/S10458-023-09626-5},
+  abstract     = {We consider the problem of connected coordinated motion planning for a large collective of simple, identical robots: 
+    From a given start grid configuration of robots, we need to reach a desired target configuration via a sequence of parallel, collision-free robot motions, such that the set of robots induces a connected grid graph at all integer times. 
+    The objective is to minimize the makespan of the motion schedule, i.e., to reach the new configuration in a minimum amount of time. 
+    We show that this problem is NP-complete, even for deciding whether a makespan of 2 can be achieved, while it is possible to check in polynomial time whether a makespan of 1 can be achieved. 
+    On the algorithmic side, we establish simultaneous constant-factor approximation for two fundamental parameters, by achieving constant stretch for constant scale. 
+    Scaled shapes (which arise by increasing all dimensions of a given object by the same multiplicative factor) have been considered in previous seminal work on self-assembly, often with unbounded or logarithmic scale factors; 
+    we provide methods for a generalized scale factor, bounded by a constant. 
+    Moreover, our algorithm achieves a constant stretch factor: If mapping the start configuration to the target configuration requires a maximum Manhattan distance of $d$, then the total duration of our overall schedule is $\mathcal{O}(d)$, which is optimal up to constant factors.}
 }
 
 @inproceedings{DBLP:conf/esa/FeketeKPRS23,
@@ -763,7 +807,18 @@
   pages        = {45:1--45:18},
   year         = {2023},
   doi          = {10.4230/LIPICS.ESA.2023.45},
-  arxiv        = {2307.01092}
+  arxiv        = {2307.01092},
+  abstract     = {For a given polygonal region $P$, the Lawn Mowing Problem (LMP) asks for a shortest tour $T$ that gets within Euclidean distance 1/2 of every point in $P$; 
+    this is equivalent to computing a shortest tour for a unit-diameter cutter $C$ that covers all of $P$. 
+    As a generalization of the Traveling Salesman Problem, the LMP is NP-hard; 
+    unlike the discrete TSP, however, the LMP has defied efforts to achieve exact solutions, due to its combination of combinatorial complexity with continuous geometry. 
+    We provide a number of new contributions that provide insights into the involved difficulties, as well as positive results that enable both theoretical and practical progress. 
+    (1) We show that the LMP is algebraically hard: it is not solvable by radicals over the field of rationals, even for the simple case in which $P$ is a $2\times 2$ square. 
+    This implies that it is impossible to compute exact optimal solutions under models of computation that rely on elementary arithmetic operations and the extraction of $k$th roots, and explains the perceived practical difficulty. 
+    (2) We exploit this algebraic analysis for the natural class of polygons with axis-parallel edges and integer vertices (i.e., polyominoes), highlighting the relevance of turn-cost minimization for Lawn Mowing tours, and leading to a general construction method for feasible tours. 
+    (3) We show that this construction method achieves theoretical worst-case guarantees that improve previous approximation factors for polyominoes. 
+    (4) We demonstrate the practical usefulness beyond polyominoes by performing an extensive practical study on a spectrum of more general benchmark polygons: 
+    We obtain solutions that are better than the previous best values by Fekete et al. (ALENEX 2023), for instance sizes up to 20 times larger.}
 }
 
 @inproceedings{DBLP:conf/alenex/FeketeKPRS23,
@@ -780,7 +835,20 @@
   year         = {2023},
   doi          = {10.1137/1.9781611977561.CH1},
   arxiv        = {2211.05891},
-  award        = {Best Paper}
+  award        = {Best Paper},
+  abstract     = {For a given polygonal region $P$, the Lawn Mowing Problem (LMP) asks for a shortest tour $T$ that gets within Euclidean distance 1 of every point in $P$; 
+    this is equivalent to computing a shortest tour for a unit-disk cutter $C$ that covers all of $P$. 
+    As a geometric optimization problem of natural practical and theoretical importance, the LMP generalizes and combines several notoriously difficult problems, including minimum covering by disks, the Traveling Salesman Problem with neighborhoods (TSPN), and the $\exists\mathbb{R}$-complete Art Gallery Problem (AGP).
+    So far, there have only been theoretical approximation algorithms with worst-case bounds of $2\sqrt{3}\alpha_{\text{TSP}\approx 3.46 \alpha_{\text{TSP}$, where $\alpha_{\text{TSP}$ is the approximation factor for the geometric TSP. 
+    Here, $\alpha_{\text{TSP}=1+\epsilon$ is theoretically possible by using one of the famous geometric approximation schemes; 
+    however, these methods are not practically applicable for concrete instances. Moreover, there have not been any exact methods for the LMP that compute provably near-optimal solutions for instances of interesting size, owing to the combination of geometric difficulties, such as a succinct characterization of optimal solutions, as well as the lack of useful lower bounds that provide practically small performance gaps.
+    In this paper, we conduct the first study of the Lawn Mowing Problem with a focus on practical computation of near-optimal solutions. 
+    To this end, we provide new theoretical insights: 
+    Optimal solutions are polygonal paths with a bounded number of vertices, i.e., they do not have any curved pieces, allowing a restriction to straight-line solutions; 
+    on the other hand, there can be relatively simple instances for which optimal solutions require a large class of irrational coordinates.
+    On the practical side, we present a primal-dual approach with provable convergence properties based on solving a special case of the TSPN restricted to witness sets.
+    In each iteration, this establishes both a valid solution and a valid lower bound, and thereby a bound on the remaining optimality gap.
+    As we demonstrate in an extensive computational study, this allows us to achieve provably optimal and near-optimal solutions for a large spectrum of benchmark instances with up to 2000 vertices.}
 }
 
 @inproceedings{eurocg23-001,
