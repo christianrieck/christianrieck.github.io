@@ -82,7 +82,13 @@
   pages        = {1--25},
   year         = {2026},
   arxiv        = {2409.06486},
-  doi          = {10.1007/s10458-026-09766-4}
+  doi          = {10.1007/s10458-026-09766-4},
+  abstract     = {We study Multi-Agent Path Finding for arrangements of labeled agents in the interior of a simply connected domain: Given a unique start and target position for each agent, the goal is to find a sequence of parallel, collision-free agent motions that minimizes the overall time (the makespan) until all agents have reached their respective targets. 
+    A natural case is that of a simply connected polygonal domain with axis-parallel boundaries and integer coordinates, i.e., a simple polyomino, which amounts to a simply connected union of lattice unit squares or cells. 
+    We focus on the particularly challenging setting of densely packed agents, i.e., one per cell, which strongly restricts the mobility of agents, and requires intricate coordination of motion. 
+    We provide a variety of novel results for this problem, including (1) a characterization of polyominoes in which a reconfiguration plan is guaranteed to exist; (2) a characterization of shape parameters that induce worst-case bounds on the makespan; (3) a suite of algorithms to achieve asymptotically worst-case optimal performance with respect to the achievable stretch for cases with severely limited maneuverability. 
+    This corresponds to bounding the ratio between obtained makespan and the lower bound provided by the max-min distance between the start and target position of any agent and our shape parameters. 
+    Our results extend findings by Demaine et al. (SICOMP 2019) who investigated the problem for solid rectangular domains, and in the closely related field of Permutation Routing, as presented by Alpert et al. (Comp. Geom. 2022) for convex pieces of grid graphs.}
 }
 
 @inproceedings{sliding-cubes-in-parallel,
@@ -120,7 +126,21 @@
 	year         = {2026},
   pages        = {37:1--37:20},
   doi          = {10.4230/LIPIcs.GD.2026.37},
-  arxiv        = {2603.05205}
+  arxiv        = {2603.05205},
+  abstract     = {We study the problem of reconfiguring plane spanning trees on point sets in the plane in convex position. 
+    A flip is a reconfiguration step in which one edge of a tree is replaced with another, yielding again a plane spanning tree. 
+    For a given point set P, the flip graph has a vertex for each plane spanning tree on P, and an edge between any two trees that differ by a single flip. 
+    The flip distance between two trees is the length of a shortest path between them in the flip graph, that is, the minimum number of flips needed to transform one tree into the other.
+    We study structural properties of shortest flip sequences. 
+    Over the years, several conjectures have been proposed regarding these sequences. 
+    The folklore happy edge conjecture suggests that any edge shared by both the initial and target tree is never flipped in a shortest flip sequence. 
+    Moreover, the parking conjecture claims that in shortest flip sequences, every edge is either flipped to a target edge or parked on the convex hull. 
+    Notably, the happy edge conjecture is implied by the parking conjecture. 
+    Furthermore, it has been conjectured that an edge is never reparked, that is, any edge resulting from a flip either is a target edge or is subsequently flipped to a target edge. 
+    Essentially, all recent flip algorithms rely on these three conjectures and the properties they imply.
+    In this paper, we disprove both the parking and the reparking conjecture. 
+    In particular, we show that a flip sequence obeying the parking property sometimes needs linearly more flips than a shortest flip sequence, and exhibit examples where any shortest flip sequence flips some edge multiple times. 
+    In contrast, we identify several conditions under which the parking and reparking properties hold; these imply that the reparking property holds for compatible flips, and may be exploited by algorithms to obtain short flip sequences, especially for the compatible case.}
 }
 
 @inproceedings{segment-watchman-routes,
@@ -164,7 +184,9 @@
 	booktitle    = {International Symposium on Computational Geometry (SoCG)},
 	year         = {2026},
   pages        = {97:1--97:4},
-  doi          = {10.4230/LIPIcs.SoCG.2026.97}
+  doi          = {10.4230/LIPIcs.SoCG.2026.97},
+  abstract     = {We analyze and visualize collaboration within the Computational Geometry community by modeling co-authorship relations as a graph, where nodes correspond to individual researchers and edges represent shared publications. 
+    By aggregating and time-slicing conference data, we construct a dynamic representation of the community that supports both interactive visualization and structured search.}
 }
 
 @inproceedings{sliding-cubes-mediaexposition,
@@ -181,7 +203,10 @@
 	booktitle    = {International Symposium on Computational Geometry (SoCG)},
 	year         = {2026},
   pages        = {96:1--96:5},
-  doi          = {10.4230/LIPIcs.SoCG.2026.96}
+  doi          = {10.4230/LIPIcs.SoCG.2026.96},
+  abstract     = {The sliding cubes model serves as a well-established theoretical framework for formalizing and analyzing reconfiguration algorithms in modular robotic systems built from face-connected cubic modules. 
+    We extend the parallel sliding cubes model from two to three dimensions, presenting new algorithms, surprising complexity results, and a generalization of the best known bounds from two to three dimensions. 
+    A companion video visualizes and explains our results.}
 }
 
 @inproceedings{tilt-automata,
@@ -198,7 +223,14 @@
   pages        = {44:1--44:19},
   arxiv        = {2603.02796},
 	year         = {2026},
-  doi          = {10.4230/LIPIcs.SoCG.2026.44}
+  doi          = {10.4230/LIPIcs.SoCG.2026.44},
+  abstract     = {Motivated by targeted drug delivery, we investigate the gathering of particles in the full tilt model of externally controlled motion planning: 
+    A set of particles is located at the tiles of a polyomino with all particles reacting uniformly to an external force by moving as far as possible in one of the four axis-parallel directions until they hit the boundary. 
+    The goal is to choose a sequence of directions that moves all particles to a common position. 
+    Our results include a polynomial-time algorithm for gathering in a completely filled polyomino as well as hardness reductions for approximating shortest gathering sequences and for determining whether the particles in a partially filled polyomino can be gathered. 
+    We pay special attention to the impact of restricted geometry, particularly polyominoes without holes. 
+    As a corollary, we make progress on an open question from [Balanza-Martinez et al., SODA 2020] by showing that deciding whether a given position can be occupied remains NP-hard in polyominoes without holes. 
+    Our results build on a connection we establish between tilt models and the theory of synchronizing automata.}
 }
 
 @inproceedings{disproving-venn,
@@ -528,7 +560,15 @@
   volume       = {38},
   number       = {2},
   year         = {2024},
-  doi          = {10.1007/S10458-024-09668-3}
+  doi          = {10.1007/S10458-024-09668-3},
+  abstract     = {When considering motion planning for a swarm of n labeled robots, we need to rearrange a given start configuration into a desired target configuration via a sequence of parallel, collision-free moves. 
+    The objective is to reach the new configuration in a minimum amount of time. 
+    Problems of this type have been considered before, with recent notable results achieving constant stretch for parallel reconfiguration: 
+    If mapping the start configuration to the target configuration requires a maximum Manhattan distance of d, the total duration of an overall schedule can be bounded to O(d), which is optimal up to constant factors. 
+    An important constraint for coordinated reconfiguration is to keep the swarm connected after each time step. 
+    In previous work, constant stretch could only be achieved if disconnected reconfiguration is allowed, or for scaled configurations of unlabeled robots; on the other hand, the existence of non-constant lower bounds on the stretch factor was unknown. 
+    We resolve these major open problems by (1) establishing a lower bound of O(sqrt(n)) for connected, labeled reconfiguration and, most importantly, by (2) proving that for scaled arrangements, constant stretch for connected, labeled reconfiguration can be achieved. 
+    In addition, we show that (3) it is NP-complete to decide whether a makespan of 2 can be achieved, while it is possible to check in polynomial time whether a schedule of makespan 1 exists.}
 }
 
 @article{DBLP:journals/comgeo/RieckS24,
