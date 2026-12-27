@@ -936,7 +936,11 @@
   booktitle    = {International Symposium on Computational Geometry (SoCG)},
   pages        = {65:1--65:6},
   year         = {2022},
-  doi          = {10.4230/LIPICS.SOCG.2022.65}
+  doi          = {10.4230/LIPICS.SOCG.2022.65},
+  abstract     = {How can a set of identical mobile agents coordinate their motions to transform their arrangement from a given starting to a desired goal configuration? 
+    We consider this question in the context of actual physical devices called Catoms, which can perform reconfiguration, but need to maintain connectivity at all times to ensure communication and energy supply. 
+    We demonstrate and animate algorithmic results, in particular a proof of hardness, as well as an algorithm that guarantees constant stretch for certain classes of arrangements: 
+    If mapping the start configuration to the target configuration requires a maximum Manhattan distance of $d$, then the total duration of our overall schedule is in $\mathcal{O}(d)$, which is optimal up to constant factors.}
 }
 
 @inproceedings{DBLP:conf/iros/GarciaYKRB22,
@@ -952,7 +956,10 @@
   pages        = {6554--6560},
   year         = {2022},
   doi          = {10.1109/IROS47612.2022.9981184},
-  arxiv        = {2207.01282}
+  arxiv        = {2207.01282},
+  abstract     = {This paper investigates using a sampling-based approach, the RRT$^*$, to reconfigure a 2D set of connected tiles in complex environments, where multiple obstacles might be present. 
+    Since the target application is automated building of discrete, cellular structures using mobile robots, there are constraints that determine what tiles can be picked up and where they can be dropped off during reconfiguration. 
+    We compare our approach to two algorithms as global and local planners, and show that we are able to find more efficient build sequences using a reasonable amount of samples, in environments with varying degrees of obstacle space.}
 }
 
 @inproceedings{DBLP:conf/isaac/FeketeKRS022,
@@ -968,7 +975,14 @@
   pages        = {17:1--17:15},
   year         = {2022},
   doi          = {10.4230/LIPICS.ISAAC.2022.17},
-  arxiv        = {2209.11028}
+  arxiv        = {2209.11028},
+  abstract     = {When considering motion planning for a swarm of n labeled robots, we need to rearrange a given start configuration into a desired target configuration via a sequence of parallel, continuous, collision-free robot motions. 
+    The objective is to reach the new configuration in a minimum amount of time; an important constraint is to keep the swarm connected at all times. 
+    Problems of this type have been considered before, with recent notable results achieving constant stretch for not necessarily connected reconfiguration: 
+    If mapping the start configuration to the target configuration requires a maximum Manhattan distance of $d$, the total duration of an overall schedule can be bounded to $\mathcal{O}(d)$, which is optimal up to constant factors. 
+    However, constant stretch could only be achieved if disconnected reconfiguration is allowed, or for scaled configurations (which arise by increasing all dimensions of a given object by the same multiplicative factor) of unlabeled robots.
+    We resolve these major open problems by (1) establishing a lower bound of $\Omega(\sqrt{n})$ for connected, labeled reconfiguration and, most importantly, by (2) proving that for scaled arrangements, constant stretch for connected reconfiguration can be achieved. 
+    In addition, we show that (3) it is NP-hard to decide whether a makespan of $2$ can be achieved, while it is possible to check in polynomial time whether a makespan of $1$ can be achieved.}
 }
 
 @inproceedings{DBLP:conf/isaac/RieckS22,
@@ -981,7 +995,21 @@
   pages        = {67:1--67:18},
   year         = {2022},
   doi          = {10.4230/LIPICS.ISAAC.2022.67},
-  arxiv        = {2209.10291}
+  arxiv        = {2209.10291},
+  abstract     = {We introduce a new variant of the art gallery problem that comes from safety issues. 
+    In this variant we are not interested in guard sets of smallest cardinality, but in guard sets with largest possible distances between these guards. 
+    To the best of our knowledge, this variant has not been considered before. 
+    We call it the Dispersive Art Gallery Problem. 
+    In particular, in the dispersive art gallery problem we are given a polygon $\mathcal{P}$ and a real number $\ell$, and want to decide whether $\mathcal{P}$ has a guard set such that every pair of guards in this set is at least a distance of $\ell$ apart.
+    In this paper, we study the vertex guard variant of this problem for the class of polyominoes. 
+    We consider rectangular visibility and distances as geodesics in the $L_1$-metric. 
+    Our results are as follows. 
+    We give a (simple) thin polyomino such that every guard set has minimum pairwise distances of at most $3$. 
+    On the positive side, we describe an algorithm that computes guard sets for simple polyominoes that match this upper bound, i.e., the algorithm constructs worst-case optimal solutions. 
+    We also study the computational complexity of computing guard sets that maximize the smallest distance between all pairs of guards within the guard sets. 
+    We prove that deciding whether there exists a guard set realizing a minimum pairwise distance for all pairs of guards of at least $5$ in a given polyomino is NP-complete.
+    We were also able to find an optimal dynamic programming approach that computes a guard set that maximizes the minimum pairwise distance between guards in tree-shaped polyominoes, i.e., computes optimal solutions. 
+    Because the shapes constructed in the NP-hardness reduction are thin as well (but have holes), this result completes the case for thin polyominoes.}
 }
 
 ----
@@ -1001,7 +1029,16 @@
   pages        = {9:1--9:16},
   year         = {2021},
   doi          = {10.4230/LIPICS.ISAAC.2021.9},
-  arxiv        = {2109.12381}
+  arxiv        = {2109.12381},
+  abstract     = {We consider the problem of coordinated motion planning for a swarm of simple, identical robots: 
+    From a given start grid configuration of robots, we need to reach a desired target configuration via a sequence of parallel, continuous, collision-free robot motions, such that the set of robots induces a connected grid graph at all integer times. 
+    The objective is to minimize the makespan of the motion schedule, i.e., to reach the new configuration in a minimum amount of time. 
+    We show that this problem is NP-hard, even for deciding whether a makespan of $2$ can be achieved, while it is possible to check in polynomial time whether a makespan of $1$ can be achieved.
+    On the algorithmic side, we establish simultaneous constant-factor approximation for two fundamental parameters, by achieving constant stretch for constant scale. 
+    Scaled shapes (which arise by increasing all dimensions of a given object by the same multiplicative factor) have been considered in previous seminal work on self-assembly, often with unbounded or logarithmic scale factors; 
+    we provide methods for a generalized scale factor, bounded by a constant. 
+    Moreover, our algorithm achieves a constant stretch factor: 
+    If mapping the start configuration to the target configuration requires a maximum Manhattan distance of $d$, then the total duration of our overall schedule is $\mathcal{O}(d)$, which is optimal up to constant factors.}
 }
 
 @inproceedings{DBLP:conf/wads/KellerRSS21,
@@ -1066,7 +1103,11 @@
   booktitle    = {International Symposium on Computational Geometry (SoCG)},
   pages        = {73:1--73:6},
   year         = {2020},
-  doi          = {10.4230/LIPICS.SOCG.2020.73}
+  doi          = {10.4230/LIPICS.SOCG.2020.73},
+  abstract     = {In this video, we consider recognition and reconfiguration of lattice-based cellular structures by very simple robots with only basic functionality. 
+    The underlying motivation is the construction and modification of space facilities of enormous dimensions, where the combination of new materials with extremely simple robots promises structures of previously unthinkable size and flexibility. 
+    We present algorithmic methods that are able to detect and reconfigure arbitrary polyominoes, based on finite-state robots, while also preserving connectivity of a structure during reconfiguration. 
+    Specific results include methods for determining a bounding box, scaling a given arrangement, and adapting more general algorithms for transforming polyominoes.}
 }
 
 @inproceedings{DBLP:conf/icra/BeckerFHKKKR020,
@@ -1086,7 +1127,15 @@
   pages        = {2508--2514},
   year         = {2020},
   doi          = {10.1109/ICRA40945.2020.9196551},
-  arxiv        = {2408.09729}
+  arxiv        = {2408.09729},
+  abstract     = {We investigate algorithmic approaches for targeted drug delivery in a complex, maze-like environment, such as a vascular system. 
+    The basic scenario is given by a large swarm of micro-scale particles ("agents") and a particular target region ("tumor") within a system of passageways. 
+    Agents are too small to contain on-board power or computation and are instead controlled by a global external force that acts uniformly on all particles, such as an applied fluidic flow or electromagnetic field. 
+    The challenge is to deliver all agents to the target region with a minimum number of actuation steps. 
+    We provide a number of results for this challenge. 
+    We show that the underlying problem is NP-hard, which explains why previous work did not provide provably efficient algorithms. 
+    We also develop a number of algorithmic approaches that greatly improve the worst-case guarantees for the number of required actuation steps. 
+    We evaluate our algorithmic approaches by a number of simulations, both for deterministic algorithms and searches supported by deep learning, which show that the performance is practically promising.}
 }
 
 @inproceedings{eurocg20-002,
@@ -1176,7 +1225,18 @@
   pages        = {11:1--11:13},
   year         = {2017},
   doi          = {10.4230/LIPICS.ISAAC.2017.11},
-  arxiv        = {1709.06299}
+  arxiv        = {1709.06299},
+  abstract     = {We present algorithmic results for the parallel assembly of many micro-scale objects in two and three dimensions from tiny particles, which has been proposed in the context of programmable matter and self-assembly for building high-yield micro-factories. 
+    The underlying model has particles moving under the influence of uniform external forces until they hit an obstacle; 
+    particles can bond when being forced together with another appropriate particle.
+    Due to the physical and geometric constraints, not all shapes can be built in this manner; this gives rise to the Tilt Assembly Problem (TAP) of deciding constructibility. 
+    For simply-connected polyominoes $P$ in 2D consisting of $N$ unit-squares ("tiles"), we prove that TAP can be decided in $\mathcal{O}(N \log N)$ time. 
+    For the optimization variant MaxTAP (in which the objective is to construct a subshape of maximum possible size), we show polyAPX-hardness: unless P=NP, MaxTAP cannot be approximated within a factor of $N^(1/3)$; for tree-shaped structures, we give an $N^(1/2)$-approximation algorithm. 
+    For the efficiency of the assembly process itself, we show that any constructible shape allows pipelined assembly, which produces copies of $P$ in $\mathcal{O}(1)$ amortized time, i.e., $N$ copies of $P$ in $\mathcal{O}(N)$ time steps. 
+    These considerations can be extended to three-dimensional objects: 
+    For the class of polycubes $P$ we prove that it is NP-hard to decide whether it is possible to construct a path between two points of $P$; 
+    it is also NP-hard to decide constructibility of a polycube $P$. 
+    Moreover, it is expAPX-hard to maximize a path from a given start point.}
 }
 
 @inproceedings{eurocg17-001,
