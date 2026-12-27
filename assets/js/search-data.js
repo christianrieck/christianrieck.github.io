@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/academicactivities/";
           },
+        },{id: "nav-teaching",
+          title: "Teaching",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
         },{id: "news-our-dagstuhl-seminar-discrete-reconfiguration-of-geometric-graphs-drawings-and-arrangements-has-been-accepted",
           title: 'Our Dagstuhl seminar Discrete Reconfiguration of Geometric Graphs, Drawings, and Arrangements has been...',
           description: "",
