@@ -1,0 +1,137 @@
+---
+layout: default
+---
+{% assign teaching = site.data.teaching %}
+{% assign has_current = false %}
+{% assign has_past = false %}
+{% for course in teaching.courses %}
+  {% if course.current == true %}
+    {% assign has_current = true %}
+  {% else %}
+    {% assign has_past = true %}
+  {% endif %}
+{% endfor %}
+
+<article class="post">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title | escape }}</h1>
+    {% if teaching.intro %}
+      <p class="post-description">{{ teaching.intro | escape }}</p>
+    {% endif %}
+  </header>
+
+  <div class="teaching-list">
+    {{ content }}
+
+    {% assign sections = 'current,past' | split: ',' %}
+    {% for section in sections %}
+      {% if section == 'current' and has_current == false %}{% continue %}{% endif %}
+      {% if section == 'past' and has_past == false %}{% continue %}{% endif %}
+      <h2>
+        {% if section == 'current' %}
+          Current semester
+        {% elsif has_current %}
+          Past courses
+        {% else %}
+          Courses
+        {% endif %}
+      </h2>
+      {% for course in teaching.courses %}
+        {% if section == 'current' and course.current != true %}{% continue %}{% endif %}
+        {% if section == 'past' and course.current == true %}{% continue %}{% endif %}
+        <div class="t-row">
+          {% assign role = course.role | strip %}
+          {% if role != empty %}
+            <span class="t-badge">{{ role | escape }}</span>
+          {% else %}
+            <span aria-hidden="true"></span>
+          {% endif %}
+          <div>
+            {% assign institution = course.institution | strip %}
+            {% assign level = course.level | strip %}
+            {% assign co_lecturer = course.with | strip %}
+            {% assign question = course.question | strip %}
+            {% assign description = course.description | strip %}
+            {% capture heading %}
+              <span class="t-heading">
+                <strong>{{ course.title | escape }}</strong>
+                <span class="t-meta">{{ course.term | escape }}</span>
+              </span>
+              <span class="t-meta">
+                {{ institution | escape }}
+                {% if level != empty %}
+                  {% if institution != empty %} · {% endif %}
+                  {{ level | escape }}
+                {% endif %}
+                {% if co_lecturer != empty %}
+                  {% if institution != empty or level != empty %} · {% endif %}
+                  with {{ co_lecturer | escape }}
+                {% endif %}
+              </span>
+            {% endcapture %}
+            {% if question != empty or description != empty %}
+              <details>
+                <summary>{{ heading }}</summary>
+                {% if question != empty %}
+                  <p>
+                    <em>{{ question | escape }}</em>
+                  </p>
+                {% endif %}
+                {% if description != empty %}
+                  <p>{{ description | escape }}</p>
+                {% endif %}
+              </details>
+            {% else %}
+              {{ heading }}
+            {% endif %}
+            {% if course.links.size > 0 %}
+              <p class="t-resources">
+                {% for link in course.links %}
+                  <a href="{{ link.url | relative_url | escape }}">{{ link.label | escape }}</a>
+                {% endfor %}
+              </p>
+            {% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    {% endfor %}
+
+    {% if teaching.assistantships.size > 0 %}
+      <h2>Teaching assistance</h2>
+      <ul>
+        {% for course in teaching.assistantships %}
+          <li class="t-archive">
+            <span>{{ course.title | escape }}</span>
+            <span class="t-meta">
+              {% assign years = course.years | strip %}
+              {{ years | escape }}
+              {% for link in course.links %}
+                {% if years != empty or forloop.first == false %} · {% endif %}
+                <a href="{{ link.url | relative_url | escape }}" aria-label="{{ course.title | escape }}, {{ link.label | escape }}">
+                  {{- link.label | escape -}}
+                </a>
+              {% endfor %}
+            </span>
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+
+    {% if teaching.supervision.size > 0 %}
+      <h2>Thesis and project supervision</h2>
+      {% if teaching.supervision_intro %}
+        <p class="t-intro">{{ teaching.supervision_intro | escape }}</p>
+      {% endif %}
+      {% for group in teaching.supervision %}
+        <div class="t-row">
+          <span class="t-badge t-level">{{ group.level | escape }}</span>
+          <ul>
+            {% for topic in group.topics %}
+              <li>{{ topic | escape }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endfor %}
+    {% endif %}
+  </div>
+</article>

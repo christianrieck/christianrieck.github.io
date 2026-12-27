@@ -1,0 +1,153 @@
+intro: My courses in graph theory and discrete geometry explore how to turn an intuition into a proof.
+
+# Independent teaching. Winter terms retain the single year used in the CV.
+# Add current: true to an active course. A question or description enables the expandable title.
+# The layout keeps approx_students and the assistantship offerings below off the public page.
+courses:
+  - title: Discrete Mathematics 2
+    term: Summer 2026
+    role: Lecturer
+    institution: University of Kassel
+    level: Graduate
+    approx_students: 15
+
+  - title: Discrete Mathematics 1
+    term: Winter 2026
+    role: Lecturer
+    institution: University of Kassel
+    level: Graduate
+    approx_students: 20
+
+  - title: Discrete Mathematics 2
+    term: Winter 2025
+    role: Lecturer
+    institution: University of Kassel
+    level: Graduate
+    approx_students: 10
+
+# Teaching as an assistant. Each subject occupies one row on the website.
+# Use "years" for unlinked years and "links" for additional years with a course website.
+# Each offering records a CV entry. The seminar has one approximate count per listed year.
+assistantships:
+  - title: Foundations of Mathematics
+    years: "2026"
+    level: Undergraduate
+    offerings:
+      - year: 2026
+        term: Winter
+        approx_students: 120
+
+  - title: Linear Algebra and Analytic Geometry
+    years: "2025"
+    level: Undergraduate
+    offerings:
+      - year: 2025
+        term: Summer
+        approx_students: 150
+
+  - title: Discrete Mathematics
+    years: "2025"
+    level: Undergraduate
+    offerings:
+      - year: 2025
+        term: Summer
+        approx_students: 40
+
+  - title: Computational Geometry
+    years: "2019–2021"
+    level: Graduate
+    offerings:
+      - year: 2021
+        term: Winter
+        approx_students: 48
+        note: International course via Zoom
+      - year: 2020
+        term: Winter
+        approx_students: 40
+        note: International course via Zoom
+      - year: 2019
+        term: Winter
+        approx_students: 18
+
+  - title: Network Algorithms
+    years: "2017–2019"
+    level: Specialized
+    links:
+      - label: "2020"
+        url: https://www.ibr.cs.tu-bs.de/courses/ss20/na/
+      - label: "2021"
+        url: https://www.ibr.cs.tu-bs.de/courses/ss21/na/
+    offerings:
+      - year: 2021
+        term: Summer
+        approx_students: 30
+      - year: 2020
+        term: Summer
+        approx_students: 50
+      - year: 2019
+        term: Summer
+        approx_students: 40
+      - year: 2018
+        term: Summer
+        approx_students: 35
+      - year: 2017
+        term: Summer
+        approx_students: 25
+
+  - title: Algorithms Seminar
+    years: "2016–2021"
+    offerings:
+      - year: 2021
+        term: Summer and winter
+        approx_students: 10
+      - year: 2020
+        term: Summer and winter
+        approx_students: 10
+      - year: 2019
+        term: Summer and winter
+        approx_students: 10
+      - year: 2018
+        term: Summer and winter
+        approx_students: 10
+      - year: 2017
+        term: Summer and winter
+        approx_students: 10
+      - year: 2016
+        term: Winter
+        approx_students: 10
+
+  - title: Algorithms and Data Structures
+    years: "2017–2018"
+    level: Undergraduate
+    offerings:
+      - year: 2018
+        term: Winter
+        approx_students: 390
+      - year: 2017
+        term: Winter
+        approx_students: 430
+
+  - title: Linear Optimization
+    years: "2016"
+    level: Graduate
+    offerings:
+      - year: 2016
+        term: Winter
+        approx_students: 20
+
+supervision_intro: A selection of topics from theses and projects I have supervised.
+supervision:
+  - level: Master’s
+    topics:
+      - Flip graphs of plane configurations
+      - Coordinating motion under separation constraints
+      - Mobile guards for polygonal regions
+  - level: Bachelor’s
+    topics:
+      - Recoloring graphs one vertex at a time
+      - Flips between spanning trees
+      - Robot motion and tile reconfiguration
+  - level: Project
+    topics:
+      - Guard placement with large distances between guards
+      - Assembly in the tilt model

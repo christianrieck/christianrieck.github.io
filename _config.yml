@@ -129,7 +129,6 @@ exclude:
   - _posts/
   - _projects/
   - _teachings/
-  - _pages/teaching.md
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md

@@ -1,0 +1,123 @@
+// Scope all teaching styles to the course overview.
+.teaching-list {
+  --teaching-muted: color-mix(in srgb, var(--global-text-color) 72%, var(--global-bg-color));
+  h2 {
+    font-size: 1.65rem;
+    margin: 2rem 0 1.15rem;
+    border-top: 1px solid var(--global-divider-color);
+    padding-top: 1rem;
+  }
+  .t-row {
+    overflow-wrap: anywhere;
+    display: grid;
+    grid-template-columns: 85px minmax(0, 1fr);
+    gap: 30px;
+    align-items: start;
+    margin-bottom: 1.35rem;
+  }
+  .t-badge {
+    text-align: center;
+    padding: 3px 4px;
+    background: #38678a;
+    color: white;
+    font-size: 0.76rem;
+    font-weight: 700;
+    border-radius: 4px;
+    line-height: 1.1;
+    margin-top: 3px;
+  }
+  .t-level {
+    background: #839958;
+    color: #0b1008;
+  }
+  .t-heading {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 1rem;
+    justify-content: space-between;
+  }
+  summary {
+    display: block;
+    cursor: pointer;
+    position: relative;
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary::before {
+    content: "";
+    position: absolute;
+    left: -0.85em;
+    top: 0.45em;
+    border-block: 0.3em solid transparent;
+    border-left: 0.45em solid currentColor;
+    opacity: 0.7;
+  }
+  details[open] summary::before {
+    transform: rotate(90deg);
+  }
+  .t-heading + .t-meta {
+    display: block;
+  }
+  summary:hover strong,
+  summary:focus-visible strong {
+    color: var(--global-theme-color);
+  }
+  details[open] {
+    margin-bottom: 0.85rem;
+  }
+  .t-meta {
+    font-size: 0.94rem;
+    color: var(--teaching-muted);
+  }
+  p {
+    margin: 0.55rem 0 0;
+    max-width: 75ch;
+  }
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  li {
+    padding-bottom: 0.28rem;
+  }
+  .t-archive {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 1rem;
+    justify-content: space-between;
+    padding: 0.3rem 0;
+  }
+  a {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+  .t-resources {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.9rem;
+  }
+  .t-intro {
+    margin-bottom: 1rem;
+  }
+  @media (max-width: 575.98px) {
+    .t-row {
+      grid-template-columns: 1fr;
+      gap: 0.5rem;
+    }
+    .t-badge {
+      width: 85px;
+    }
+    details {
+      margin-left: 0.85rem;
+    }
+    .t-heading {
+      flex-direction: column;
+    }
+    .t-resources {
+      margin-left: 0.85rem;
+    }
+  }
+}
