@@ -40,7 +40,19 @@
                   Micha{\l} T. Seweryn},
   title        = {Treewidth explodes in upward planar triangulations},
 	year         = {2026},
-  arxiv        = {2612.10936}
+  arxiv        = {2612.10936},
+  abstract     = {Biedl and Ruiz Velázquez [Comput. Geom. 2013] showed that every undirected planar graph of treewidth at most $k\geq 3$ admits a triangulation of treewidth at most $k$. 
+    In this paper, we show that requiring upward planarity changes the answer dramatically. 
+    An upward planar drawing is a crossing-free drawing of a digraph in which every edge is directed monotonically upward. 
+    Even when the input has treewidth two, every upward planar triangulation may have arbitrarily large treewidth: 
+    for every $k\geq 2$, we construct an upward planar partial $2$-tree whose every upward planar triangulation has treewidth at least $k$. 
+    Yet every upward planar $2$-tree admits an upward planar triangulation of treewidth at most six on the same vertex set. 
+    Thus, a constant bound holds for upward planar $2$-trees but fails for upward planar partial $2$-trees. 
+    Finally, we consider the computational complexity of deciding whether an upward planar graph admits an upward planar triangulation of treewidth at most $k$. 
+    We show that this problem is NP-complete. 
+    Furthermore, we show that every upward planar graph of treewidth $k\geq 2$ with a unique source and a unique sink admits an upward planar triangulation of treewidth at most $k+1$. 
+    Moreover, we show that even on this class, deciding whether treewidth $k$ suffices is polynomial-time equivalent to computing the treewidth of a planar graph. 
+    It is a long-standing open question whether the latter problem admits a polynomial-time algorithm.}
 }
 
 @misc{happy-edge-conjecture,
@@ -52,17 +64,33 @@
                   Birgit Vogtenhuber},
   title        = {Counterexamples to the happy edge conjecture in plane spanning trees},
 	year         = {2026},
-  arxiv        = {2611.05300}
+  arxiv        = {2611.05300},
+  abstract     = {We study the problem of reconfiguring plane, straight-line spanning trees on point sets in the plane. 
+    A flip is a reconfiguration step in which one edge of a tree is replaced with another, yielding again a plane spanning tree. 
+    For a given point set $P$, the flip graph has a vertex for each plane spanning tree on $P$, and an edge between any two trees that differ by a single flip.
+    The folklore happy edge conjecture suggests that for every pair of trees there is a shortest flip sequence between them that retains all edges that are contained in both trees (so-called happy edges). 
+    This conjecture was computationally verified for up to 10 points in convex position. 
+    In this paper, we disprove this conjecture both on general point sets and on point sets in convex position by providing two counterexamples on 16 and 30 points, respectively. 
+    Moreover, we construct families of arbitrarily large counterexamples for both settings in which allowing a single happy edge to be removed, while preserving all other happy edges, yields shortest flip sequences that are shorter than those preserving all happy edges by a term linear in the number of vertices. 
+    The counterexamples for point sets in general position also hold for compatible flips, while the happy edge property holds for compatible flips in convex point sets as shown by Aichholzer, Dorfer, and Vogtenhuber [GD'25].
+    Moreover, we confirm a conjecture of Aichholzer, Dorfer, Kramer, Rieck, and Vogtenhuber [GD'26]: an edge may have to be flipped a linear number of times in every shortest flip sequence.}
 }
 
 @misc{restless-guards-arxiv,
-      abbr      = {Preprint},
-      title     = {Restless guards: Robust guarding of polyominoes}, 
-      author    = {Linda Kleist and
-                   Ramin Kosfeld and
-                   Christian Rieck},
-      year      = {2026},
-      arxiv     = {2610.21793} 
+  abbr         = {Preprint},
+  title        = {Restless guards: Robust guarding of polyominoes}, 
+  author       = {Linda Kleist and
+                  Ramin Kosfeld and
+                  Christian Rieck},
+  year         = {2026},
+  arxiv        = {2610.21793},
+  abstract     = {The art gallery problem is a fundamental problem whose practical applications have inspired numerous variants. 
+    In this work, we investigate a setting in which full coverage of the gallery shall be ensured despite locational uncertainty of the guards.
+    We study this problem for polyominoes under rectangular visibility, where a $k$-restless guard assigned to a cell may move to any cell within distance at most $k$. 
+    While all polyominoes are guardable for $k\in\{0,1\}$, the same is not true for all $k\geq 2$. 
+    However, for a given polyomino $P$ and integer $k$, we present an algorithm that identifies a $k$-restless guard set of $P$ in polynomial time, or decides that no such set exists. 
+    For the cases $k\in \{0,1\}$, where $k$-restless guard sets always exist, we provide tight worst-case bounds on the number of $k$-restless guards that are always sufficient and sometimes necessary to guard a hole-free polyomino with $n$ vertices or $m$ cells.
+    Moreover, we show that computing a minimum guard set is NP-hard. Complementing the hardness, we provide polynomial-time algorithms for solving the problem optimally for histograms, and leverage this to obtain a $20k$-approximation for polyominoes without holes.}
 }
 
 @article{DBLP:journals/aamas/FeketeK0NRS26,
@@ -174,7 +202,17 @@
                    Christian Rieck and 
                    Sampson Wong},
       year      = {2026},
-      arxiv     = {2603.16510}
+      arxiv     = {2603.16510},
+      abstract  = {We investigate coordinated motion planning (CMP) for unit square robots in the plane under the $L_1$ metric. 
+        Given two arrangements of $k$ robots, we seek a movement schedule minimizing one of three objectives: 
+        the Min-Sum objective (sum of distances), the Min-Makespan objective (latest time of arrival) and the Min-Exposure objective (a new objective). 
+        For Min-Sum and Min-Makespan, we provide a simplified approach and improved bounds, compared to Eiben, Ganian and Kanj (SoCG 2023). 
+        To this end, we partition the configuration space based on the relative ordering of the robots. 
+        This leads to a simple and efficient framework to discretize the search space. 
+        Our results extend to several settings in the plane, including convex robots in convex domains and vertex robots in rectangular grids. 
+        Finally, we apply our results to the new Min-Exposure objective. 
+        Given a set of polygonal regions that provide cover, the task is to find a schedule with minimal elapsed time during which at least one robot is not fully covered. 
+        We give an $\mathcal{O}(n^4\log n) time algorithm that computes exposure-minimal schedules for $k=2$ robots, and an XP algorithm for arbitrary $k$.}
 }
 
 @inproceedings{visualizing-cg-community,
