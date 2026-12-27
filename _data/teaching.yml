@@ -1,4 +1,4 @@
-intro: My courses in graph theory and discrete geometry explore how to turn an intuition into a proof.
+# intro: My courses in graph theory and discrete geometry explore how to turn an intuition into a proof.
 
 # Independent teaching. Winter terms retain the single year used in the CV.
 # Add current: true to an active course. A question or description enables the expandable title.
@@ -30,6 +30,7 @@ courses:
 # Each offering records a CV entry. The seminar has one approximate count per listed year.
 assistantships:
   - title: Foundations of Mathematics
+    institution: University of Kassel
     years: "2026"
     level: Undergraduate
     offerings:
@@ -38,6 +39,7 @@ assistantships:
         approx_students: 120
 
   - title: Linear Algebra and Analytic Geometry
+    institution: University of Kassel
     years: "2025"
     level: Undergraduate
     offerings:
@@ -46,6 +48,7 @@ assistantships:
         approx_students: 150
 
   - title: Discrete Mathematics
+    institution: University of Kassel
     years: "2025"
     level: Undergraduate
     offerings:
@@ -54,6 +57,7 @@ assistantships:
         approx_students: 40
 
   - title: Computational Geometry
+    institution: TU Braunschweig
     years: "2019–2021"
     level: Graduate
     offerings:
@@ -70,6 +74,7 @@ assistantships:
         approx_students: 18
 
   - title: Network Algorithms
+    institution: TU Braunschweig
     years: "2017–2019"
     level: Specialized
     links:
@@ -95,6 +100,7 @@ assistantships:
         approx_students: 25
 
   - title: Algorithms Seminar
+    institution: TU Braunschweig
     years: "2016–2021"
     offerings:
       - year: 2021
@@ -117,6 +123,7 @@ assistantships:
         approx_students: 10
 
   - title: Algorithms and Data Structures
+    institution: TU Braunschweig
     years: "2017–2018"
     level: Undergraduate
     offerings:
@@ -128,6 +135,7 @@ assistantships:
         approx_students: 430
 
   - title: Linear Optimization
+    institution: TU Braunschweig
     years: "2016"
     level: Graduate
     offerings:
@@ -135,19 +143,19 @@ assistantships:
         term: Winter
         approx_students: 20
 
-supervision_intro: A selection of topics from theses and projects I have supervised.
-supervision:
-  - level: Master’s
-    topics:
-      - Flip graphs of plane configurations
-      - Coordinating motion under separation constraints
-      - Mobile guards for polygonal regions
-  - level: Bachelor’s
-    topics:
-      - Recoloring graphs one vertex at a time
-      - Flips between spanning trees
-      - Robot motion and tile reconfiguration
-  - level: Project
-    topics:
-      - Guard placement with large distances between guards
-      - Assembly in the tilt model
+# supervision_intro: A selection of topics from theses and projects I have supervised.
+# supervision:
+#  - level: Master’s
+#    topics:
+#      - Flip graphs of plane configurations
+#      - Coordinating motion under separation constraints
+#      - Mobile guards for polygonal regions
+#  - level: Bachelor’s
+#    topics:
+#      - Recoloring graphs one vertex at a time
+#      - Flips between spanning trees
+#      - Robot motion and tile reconfiguration
+#  - level: Project
+#    topics:
+#      - Guard placement with large distances between guards
+#      - Assembly in the tilt model

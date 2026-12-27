@@ -101,7 +101,13 @@ layout: default
       <ul>
         {% for course in teaching.assistantships %}
           <li class="t-archive">
-            <span>{{ course.title | escape }}</span>
+            <span>
+              {{ course.title | escape }}
+              {% assign institution = course.institution | strip %}
+              {% if institution != empty %}
+                <span class="t-meta">· {{ institution | escape }}</span>
+              {% endif %}
+            </span>
             <span class="t-meta">
               {% assign years = course.years | strip %}
               {{ years | escape }}
