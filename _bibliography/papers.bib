@@ -919,7 +919,17 @@
   number       = {10},
   pages        = {2871--2897},
   year         = {2022},
-  doi          = {10.1007/S00453-022-00992-2}
+  doi          = {10.1007/S00453-022-00992-2},
+  abstract     = {In micro- and nano-scale systems, particles can be moved by using an external force like gravity or a magnetic field. 
+    In the presence of adhesive particles that can attach to each other, the challenge is to decide whether a shape is constructible. 
+    Previous work provides a class of shapes for which constructibility can be decided efficiently when particles move maximally into the same direction induced by a global signal.
+    In this paper we consider the single step model, i.e., a model in which each particle moves one unit step into the given direction. 
+    We restrict the assembly process such that at each single time step actually one particle is added to and moved within the workspace.
+    We prove that deciding constructibility is NP-complete for three-dimensional shapes, and that a maximum constructible shape can be approximated. 
+    The same approximation algorithm applies for 2D. 
+    We further present linear-time algorithms to decide whether or not a tree-shape in 2D or 3D is constructible.
+    Scaling a shape yields constructibility; in particular we show that the $2$-scaled copy of every non-degenerate polyomino is constructible. 
+    In the three-dimensional setting we show that the $3$-scaled copy of every non-degenerate polycube is constructible.}
 }
 
 @inproceedings{DBLP:conf/compgeom/BourgeoisFKKPRS22,
@@ -1053,7 +1063,16 @@
   pages        = {513--527},
   year         = {2021},
   doi          = {10.1007/978-3-030-83508-8\_37},
-  arxiv        = {2105.05784}
+  arxiv        = {2105.05784},
+  abstract     = {In micro- and nano-scale systems, particles can be moved by using an external force such as  gravity or a magnetic field.
+	  In the presence of adhesive particles that can attach to each other, the challenge is to decide whether a shape is constructible.
+	  Previous work provides a class of shapes for which constructibility can be decided efficiently, when particles move maximally into the same direction on actuation. 
+	  In this paper, we consider a stronger model. 
+    On actuation, each particle moves one unit step into the given direction.	
+    We prove that deciding constructibility is NP-hard for three-dimensional shapes, and that a maximum constructible shape can be approximated. 
+    The same approximation algorithm applies for 2D. 	
+	  We further present linear-time algorithms to decide whether a tree-shape in 2D or 3D is constructible.
+	  If scaling is allowed, we show that the $c$-scaled copy of every non-degenerate polyomino is constructible, for every $c \geq 2$.}
 }
 
 ----
@@ -1078,7 +1097,19 @@
   pages        = {165--187},
   year         = {2020},
   doi          = {10.1007/S00453-018-0483-9},
-  invitation   = {special issue}
+  invitation   = {special issue},
+  abstract     = {We present algorithmic results for the parallel assembly of many micro-scale objects in two and three dimensions from tiny particles, which has been proposed in the context of programmable matter and self-assembly for building high-yield micro-factories.
+    The underlying model has particles moving under the influence of uniform external forces until they hit an obstacle. 
+    Particles bond when forced together with another appropriate particle. 
+    Due to the physical and geometric constraints, not all shapes can be built in this manner; 
+    this gives rise to the Tilt Assembly Problem (TAP) of deciding constructibility. 
+    For simply-connected polyominoes $P$ in 2D consisting of $N$ unit-squares (“tiles”), we prove that TAP can be decided in $O(N \log N)$ time. 
+    For the optimization variant MaxTAP (in which the objective is to construct a subshape of maximum possible size), we show polyAPX-hardness: 
+    unless P = NP, MaxTAP cannot be approximated within a factor of $\Omega(N^{1/3})$; for tree-shaped structures, we give an $\Omega(N^{1/2})$-approximation algorithm. 
+    For the efficiency of the assembly process itself, we show that any constructible shape allows pipelined assembly, which produces copies of $P$ in $O(1)$ amortized time, i.e., $N$ copies of $P$ in $O(N)$ time steps. 
+    These considerations can be extended to three-dimensional objects: 
+    For the class of polycubes $P$ we prove that it is NP-hard to decide whether it is possible to construct a path between two points of $P$; it is also NP-hard to decide constructibility of a polycube $P$. 
+    Moreover, it is expAPX-hard to maximize a sequentially constructible path from a given start point.}
 }
 
 @inproceedings{DBLP:conf/compgeom/Abdel-RahmanBBC20,
@@ -1187,7 +1218,17 @@
   pages        = {448--460},
   year         = {2018},
   doi          = {10.1007/978-3-319-77404-6\_33},
-  arxiv        = {1712.06498}
+  arxiv        = {1712.06498},
+  abstract     = {We consider dynamic loading and unloading problems for heavy geometric objects. 
+    The challenge is to maintain balanced configurations at all times: 
+    minimize the maximal motion of the overall center of gravity. 
+    While this problem has been studied from an algorithmic point of view, previous work only focuses on balancing the final center of gravity; 
+    we give a variety of results for computing balanced loading and unloading schemes that minimize the maximal motion of the center of gravity during the entire process.
+    In particular, we consider the one-dimensional case and distinguish between loading and unloading. 
+    In the unloading variant, the positions of the intervals are given, and we search for an optimal unloading order of the intervals. 
+    We prove that the unloading variant is NP-complete and give a 2.7-approximation algorithm. 
+    In the loading variant, we have to compute both the positions of the intervals and their loading order. 
+    We give optimal approaches for several variants that model diﬀerent loading scenarios that may arise, e.g., in the loading of a transport ship with containers.}
 }
 
 @inproceedings{eurocg18-001,
